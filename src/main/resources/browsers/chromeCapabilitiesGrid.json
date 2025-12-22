@@ -1,9 +1,25 @@
 {
   "browserName": "chrome",
-  "goog:chromeOptions": {"args": ["disable-infobars","--headless","--window-size=1920x1080 ", "--no-sandbox", "--disable-dev-shm-usage" , "--ignore-certificate-errors", "--start-maximized"],
+  "goog:chromeOptions": {
+    "args": [
+      "disable-infobars",
+
+      "--window-size=1920,1080",
+      "--no-sandbox",
+      "--disable-dev-shm-usage",
+      "--ignore-certificate-errors",
+      "--disable-blink-features=AutomationControlled",
+      "--disable-notifications",
+      "--disable-save-password-bubble"
+    ],
     "extensions": [],
-    "prefs": {"printing.enabled": false}
+    "prefs": {
+      "printing.enabled": false,
+      "credentials_enable_service": false,
+      "profile.password_manager_enabled": false
+    }
   },
   "platform": "ANY",
-  "recordVideo":"false"
+  "recordVideo": "false"
 }
+
