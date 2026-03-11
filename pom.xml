@@ -4,7 +4,11 @@
 	<parent>
 		<groupId>io.lippia</groupId>
 		<artifactId>root</artifactId>
+<<<<<<< HEAD
 		<version>3.3.0.4</version>
+=======
+		<version>3.3.0.3</version>
+>>>>>>> 7cc2f14d26e98c179a9c4b24ee9d3b8a28bfe94e
 	</parent>
 
 	<groupId>Lippia-Web-Example-Project</groupId>
@@ -28,7 +32,11 @@
 		<!-- cucumber options -->
 		<cucumber.stepsDefinitions>--glue / </cucumber.stepsDefinitions>
 		<cucumber.hooks>--glue	com/crowdar/bdd/cukes/hooks</cucumber.hooks>
+<<<<<<< HEAD
 		<cucumber.tags>@LoginArcheSalud</cucumber.tags>
+=======
+		<cucumber.tags>@</cucumber.tags>
+>>>>>>> 7cc2f14d26e98c179a9c4b24ee9d3b8a28bfe94e
 		<pretty.plugin>--plugin pretty</pretty.plugin>
 		<crowdar.cucumber.plugins>--plugin pretty --plugin com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter: --plugin com.crowdar.examples.listeners.CucumberListener:</crowdar.cucumber.plugins>
 		<crowdar.extent.host.name>LocalMachine</crowdar.extent.host.name>
@@ -36,12 +44,21 @@
 		<crowdar.extent.user.name>User.name</crowdar.extent.user.name>
 		<cucumber.report>--plugin lippia.web.reporters.CucumberReporter:</cucumber.report>
 		<test-manager.report>--plugin lippia.web.reporters.TestManagerReporter:</test-manager.report>
+<<<<<<< HEAD
 		<crowdar.cucumber.option>src/test/resources/web/features ${cucumber.hooks} ${cucumber.stepsDefinitions} --tags 'not @Ignore' --tags ${cucumber.tags} --plugin pretty ${cucumber.report}</crowdar.cucumber.option>
 
 		<!-- client project custom properties -->
 		<web-app.url>https://staging-app.vivibalance.com/auth/login</web-app.url>
 
 
+=======
+		<crowdar.cucumber.option>src/test/resources/web/features ${cucumber.hooks} ${cucumber.stepsDefinitions} --tags 'not @Ignore' --tags ${cucumber.tags} ${cucumber.report}</crowdar.cucumber.option>
+
+		<!-- client project custom properties -->
+		<web-app.url>https://staging-app.vivibalance.com/t/home/</web-app.url>
+		<!--web_app.user> <web_app.user>
+		<web_app.pass> <web_app.pass-->
+>>>>>>> 7cc2f14d26e98c179a9c4b24ee9d3b8a28bfe94e
 	</properties>
 	<profiles>
 
@@ -129,6 +146,7 @@
 		<dependency>
 			<groupId>io.lippia.report</groupId>
 			<artifactId>ltm-cucumber4-adapter</artifactId>
+<<<<<<< HEAD
 			<version>1.6</version>
 		</dependency>
 		<dependency>
@@ -142,6 +160,9 @@
 					<artifactId>slf4j-api</artifactId>
 				</exclusion>
 			</exclusions>
+=======
+			<version>1.4</version>
+>>>>>>> 7cc2f14d26e98c179a9c4b24ee9d3b8a28bfe94e
 		</dependency>
 		<dependency>
 			<groupId>io.lippia.report</groupId>

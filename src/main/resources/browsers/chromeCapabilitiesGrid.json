@@ -1,5 +1,6 @@
 {
   "browserName": "chrome",
+<<<<<<< HEAD
   "goog:chromeOptions": {
     "args": [
       "disable-infobars",
@@ -23,3 +24,12 @@
   "recordVideo": "false"
 }
 
+=======
+  "goog:chromeOptions": {"args": ["disable-infobars","--headless","--window-size=1920x1080 ", "--no-sandbox", "--disable-dev-shm-usage" , "--ignore-certificate-errors", "--start-maximized"],
+    "extensions": [],
+    "prefs": {"printing.enabled": false}
+  },
+  "platform": "ANY",
+  "recordVideo":"false"
+}
+>>>>>>> 7cc2f14d26e98c179a9c4b24ee9d3b8a28bfe94e
