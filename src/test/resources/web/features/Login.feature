@@ -1,4 +1,4 @@
-@LoginArcheSalud
+@LoginArcheSalud @TobeAutomated
 Feature:Login
 
   Background:
@@ -14,3 +14,4 @@ Feature:Login
     Examples:
       | usuario                     | password      |
       | contrerasrosana7@gmail.com  | rosana7@gmail |
+      | estudiosrocon@gmail.com     | Estudio79@*   |
