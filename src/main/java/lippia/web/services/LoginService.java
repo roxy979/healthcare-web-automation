@@ -13,6 +13,10 @@ public class LoginService extends ActionManager {
 
         navigateTo(PropertyManager.getProperty("web.base.url"));
     }
+    public static void navegarWeb2(){
+
+        navigateTo(PropertyManager.getProperty("web.base.url2"));
+    }
     public static void ingresarUsuarioyContraseña(String usuario,String password){
         setInput(Loginconstants.INPUT_EMAIL_XPATH,usuario);
         setInput(Loginconstants.INPUT_PASSWORD_XPATH,password);
