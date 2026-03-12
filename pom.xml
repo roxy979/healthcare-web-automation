@@ -28,7 +28,7 @@
 		<!-- cucumber options -->
 		<cucumber.stepsDefinitions>--glue / </cucumber.stepsDefinitions>
 		<cucumber.hooks>--glue	com/crowdar/bdd/cukes/hooks</cucumber.hooks>
-		<cucumber.tags>@LoginArcheSalud</cucumber.tags>
+		<cucumber.tags>@loginexitoso</cucumber.tags>
 		<pretty.plugin>--plugin pretty</pretty.plugin>
 		<crowdar.cucumber.plugins>--plugin pretty --plugin com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter: --plugin com.crowdar.examples.listeners.CucumberListener:</crowdar.cucumber.plugins>
 		<crowdar.extent.host.name>LocalMachine</crowdar.extent.host.name>
@@ -36,7 +36,7 @@
 		<crowdar.extent.user.name>User.name</crowdar.extent.user.name>
 		<cucumber.report>--plugin lippia.web.reporters.CucumberReporter:</cucumber.report>
 		<test-manager.report>--plugin lippia.web.reporters.TestManagerReporter:</test-manager.report>
-		<crowdar.cucumber.option>src/test/resources/web/features ${cucumber.hooks} ${cucumber.stepsDefinitions} --tags 'not @Ignore' --tags ${cucumber.tags} --plugin pretty ${cucumber.report}</crowdar.cucumber.option>
+		<crowdar.cucumber.option>src/test/resources/web/features ${cucumber.hooks} ${cucumber.stepsDefinitions} --tags 'not @Ignore' --tags ${cucumber.tags} --plugin pretty ${test-manager.report}</crowdar.cucumber.option>
 
 		<!-- client project custom properties -->
 		<web-app.url>https://staging-app.vivibalance.com/auth/login</web-app.url>
@@ -164,14 +164,15 @@
 						<suiteXmlFile>${runner}</suiteXmlFile>
 					</suiteXmlFiles>
 					<systemPropertyVariables>
-						<TEST_MANAGER_USERNAME></TEST_MANAGER_USERNAME>
-						<TEST_MANAGER_PASSWORD></TEST_MANAGER_PASSWORD>
-						<TEST_MANAGER_API_HOST></TEST_MANAGER_API_HOST>
+						<TEST_MANAGER_USERNAME>rocontreras</TEST_MANAGER_USERNAME>
+						<TEST_MANAGER_PASSWORD>Lippia@Ro79</TEST_MANAGER_PASSWORD>
+						<TEST_MANAGER_API_HOST>https://crowdaracademy.testmanager.lippia.io/</TEST_MANAGER_API_HOST>
 						<TEST_MANAGER_API_PORT></TEST_MANAGER_API_PORT>
-						<TEST_MANAGER_RUN_NAME></TEST_MANAGER_RUN_NAME>
-						<TEST_MANAGER_PROJECT_CODE></TEST_MANAGER_PROJECT_CODE>
-						<TEST_MANAGER_REPOSITORY_URL></TEST_MANAGER_REPOSITORY_URL>
-						<TEST_MANAGER_REPOSITORY_BRANCH></TEST_MANAGER_REPOSITORY_BRANCH>
+						<TEST_MANAGER_RUN_NAME>TestArcheSaludAUTO</TEST_MANAGER_RUN_NAME>
+						<TEST_MANAGER_PROJECT_CODE>ARCHE</TEST_MANAGER_PROJECT_CODE>
+						<TEST_MANAGER_REPOSITORY_URL>https://github.com/archesoftwarestudio/lippia-crowdar-balance.git</TEST_MANAGER_REPOSITORY_URL>
+						<TEST_MANAGER_REPOSITORY_BRANCH>main</TEST_MANAGER_REPOSITORY_BRANCH>
+						<TEST.MANAGER.ACCESS.TOKEN>SO7yqjEZPCfAM3tQfIWiM4lOvH1rn/+ikaR8dcIVXY6k9tpjV5FvZbtU/54ffbik0/L+Oh6fLdPI4yk/x31wMUIB+30m</TEST.MANAGER.ACCESS.TOKEN>
 					</systemPropertyVariables>
 				</configuration>
 			</plugin>
