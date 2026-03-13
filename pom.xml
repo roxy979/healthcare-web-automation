@@ -164,6 +164,7 @@
 					<suiteXmlFiles>
 						<suiteXmlFile>${runner}</suiteXmlFile>
 					</suiteXmlFiles>
+
 					<systemPropertyVariables>
 						<TEST_MANAGER_USERNAME></TEST_MANAGER_USERNAME>
 						<TEST_MANAGER_PASSWORD></TEST_MANAGER_PASSWORD>
@@ -175,6 +176,7 @@
 						<TEST_MANAGER_REPOSITORY_BRANCH>main</TEST_MANAGER_REPOSITORY_BRANCH>
 						<TEST_MANAGER_ACCESS_TOKEN>lIqg6kQ3PLmMINncRoBozhu1lxBbIBinhktkO1I059dYYPZ2n4+QXUDEbwiHHi1pSjdbFEsuHDRwMkmo0YIiq8AjrEMOm6Und+51GC4LCNev5ktNGA==</TEST_MANAGER_ACCESS_TOKEN>
 					</systemPropertyVariables>
+
 				</configuration>
 			</plugin>
 		</plugins>
