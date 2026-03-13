@@ -1,20 +1,21 @@
 package lippia.web.services;
 
 import com.crowdar.core.actions.ActionManager;
-import lippia.web.Actions.CustomWebActionManager;
 import lippia.web.constants.RegisterConstants;
 import org.testng.Assert;
 
-public class RegisterService extends ActionManager {
+public class RegisterService extends ActionManager{
     public static void clickBotonPageLogin(){
         waitPresence(RegisterConstants.BUTTON_PAGE_LOGIN_XPATH).isDisplayed();
         click(RegisterConstants.BUTTON_PAGE_LOGIN_XPATH);
     }
-    public static void clickBotonRegistrar(String textoBoton) {
-        CustomWebActionManager.clickButtonByText(textoBoton);
+    public static void clickBotonRegistrar(){
+        waitPresence(RegisterConstants.BUTTON_REGISTER_XPATH).isDisplayed();
+        click(RegisterConstants.BUTTON_REGISTER_XPATH);
     }
     public static void clickBotonCrearCuenta() {
-        click(RegisterConstants.BUTTON_PAGE_LOGIN_XPATH);
+        waitPresence(RegisterConstants.BUTTON_CREATE_ACCOUNT_XPATH);
+        click(RegisterConstants.BUTTON_CREATE_ACCOUNT_XPATH);
     }
 
     public static void setCampoMail(String mail){

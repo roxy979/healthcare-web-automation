@@ -4,7 +4,7 @@ Feature: User Register
   Background:
     Given me encuentro en la pagina Arche Salud
 
-  @Registro @RegistroExitoso @Smoke @ToBeAutomated
+  @Registro @RegistroExitoso @Smoke @Automated
   Scenario Outline: Registro usuario exitoso con mail
     And hago click en el boton Registrarte
     And seteo el campo email con <mail>
