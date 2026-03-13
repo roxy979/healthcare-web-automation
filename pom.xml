@@ -27,8 +27,8 @@
 
 		<!-- cucumber options -->
 		<cucumber.stepsDefinitions>--glue / </cucumber.stepsDefinitions>
-		<cucumber.hooks>--glue	com/crowdar/bdd/cukes/hooks</cucumber.hooks>
-		<cucumber.tags>@loginexitoso</cucumber.tags>
+		<cucumber.hooks>--glue com/crowdar/bdd/cukes/hooks</cucumber.hooks>
+		<cucumber.tags>@Loginexitoso</cucumber.tags>
 		<pretty.plugin>--plugin pretty</pretty.plugin>
 		<crowdar.cucumber.plugins>--plugin pretty --plugin com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter: --plugin com.crowdar.examples.listeners.CucumberListener:</crowdar.cucumber.plugins>
 		<crowdar.extent.host.name>LocalMachine</crowdar.extent.host.name>
@@ -36,7 +36,7 @@
 		<crowdar.extent.user.name>User.name</crowdar.extent.user.name>
 		<cucumber.report>--plugin lippia.web.reporters.CucumberReporter:</cucumber.report>
 		<test-manager.report>--plugin lippia.web.reporters.TestManagerReporter:</test-manager.report>
-		<crowdar.cucumber.option>src/test/resources/web/features ${cucumber.hooks} ${cucumber.stepsDefinitions} --tags 'not @Ignore' --tags ${cucumber.tags} --plugin pretty ${cucumber.report}</crowdar.cucumber.option>
+		<crowdar.cucumber.option>src/test/resources/web/features ${cucumber.hooks} ${cucumber.stepsDefinitions} --tags 'not @Ignore' --tags ${cucumber.tags} --plugin pretty ${test-manager.report}</crowdar.cucumber.option>
 
 		<!-- client project custom properties -->
 		<web-app.url>https://staging-app.vivibalance.com/auth/login</web-app.url>
@@ -125,12 +125,12 @@
 		<dependency>
 			<groupId>io.lippia</groupId>
 			<artifactId>core</artifactId>
-			<version>3.3.0.3</version>
+			<version>3.3.0.4</version>
 		</dependency>
 		<dependency>
 			<groupId>io.lippia.report</groupId>
 			<artifactId>ltm-cucumber4-adapter</artifactId>
-			<version>1.6</version>
+			<version>2.0.1</version>
 		</dependency>
 		<dependency>
 			<groupId>io.github.bonigarcia</groupId>
@@ -173,7 +173,7 @@
 						<TEST_MANAGER_PROJECT_CODE>ARCHE</TEST_MANAGER_PROJECT_CODE>
 						<TEST_MANAGER_REPOSITORY_URL>https://github.com/archesoftwarestudio/lippia-crowdar-balance.git</TEST_MANAGER_REPOSITORY_URL>
 						<TEST_MANAGER_REPOSITORY_BRANCH>main</TEST_MANAGER_REPOSITORY_BRANCH>
-						<TEST.MANAGER.ACCESS.TOKEN>SO7yqjEZPCfAM3tQfIWiM4lOvH1rn/+ikaR8dcIVXY6k9tpjV5FvZbtU/54ffbik0/L+Oh6fLdPI4yk/x31wMUIB+30m</TEST.MANAGER.ACCESS.TOKEN>
+						<TEST_MANAGER_ACCESS_TOKEN>SO7yqjEZPCfAM3tQfIWiM4lOvH1rn/+ikaR8dcIVXY6k9tpjV5FvZbtU/54ffbik0/L+Oh6fLdPI4yk/x31wMUIB+30m</TEST_MANAGER_ACCESS_TOKEN>
 					</systemPropertyVariables>
 				</configuration>
 			</plugin>
