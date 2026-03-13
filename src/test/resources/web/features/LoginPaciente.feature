@@ -1,13 +1,10 @@
-##Modificado
-
-
-@LoginArcheSalud @TobeAutomated
+@LoginArcheSalud @TobeAutomated @LoginPaciente
 Feature:Login
 
   Background:
     Given me encuentro en la pagina Arche Salud
 
-  @loginexitoso @TobeAutomated
+  @Loginexitoso @TobeAutomated
   Scenario Outline: Usuario logueado exitosamente
 
     And ingreso con el usuario <usuario> y contraseña <password>
@@ -19,7 +16,7 @@ Feature:Login
       | contrerasrosana7@gmail.com  | rosana7@gmail |
       | estudiosrocon@gmail.com     | Estudio79@*   |
 
-  @loginfallido @TobeAutomated
+  @Loginfallido @TobeAutomated
   Scenario Outline: Usuario con ingreso fallido
 
     And ingreso con el usuario <usuario> y contraseña <password>

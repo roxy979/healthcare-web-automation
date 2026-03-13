@@ -2,7 +2,7 @@ package lippia.web.services;
 
 import com.crowdar.core.PropertyManager;
 import com.crowdar.core.actions.ActionManager;
-import lippia.web.constants.Loginconstants;
+import lippia.web.constants.LoginPacienteconstants;
 import org.testng.Assert;
 
 
@@ -18,15 +18,15 @@ public class LoginService extends ActionManager {
         navigateTo(PropertyManager.getProperty("web.base.url2"));
     }
     public static void ingresarUsuarioyContraseña(String usuario,String password){
-        setInput(Loginconstants.INPUT_EMAIL_XPATH,usuario);
-        setInput(Loginconstants.INPUT_PASSWORD_XPATH,password);
+        setInput(LoginPacienteconstants.INPUT_EMAIL_XPATH,usuario);
+        setInput(LoginPacienteconstants.INPUT_PASSWORD_XPATH,password);
     }
     public static void presionarBottonLogin(){
 
-        click(Loginconstants.BUTTON_LOGIN_XPATH);
+        click(LoginPacienteconstants.BUTTON_LOGIN_XPATH);
     }
     public static void verificarMensajeError(String mensaje){
-        String mensajeReal = getText(Loginconstants.ERROR_LOGIN_XPATH);
+        String mensajeReal = getText(LoginPacienteconstants.ERROR_LOGIN_XPATH);
         Assert.assertTrue(mensajeReal.contains(mensaje), "El mensaje esperado no coincide" +
                 ".Esperado:" + mensaje + "Encontrado: " + mensajeReal);
     }

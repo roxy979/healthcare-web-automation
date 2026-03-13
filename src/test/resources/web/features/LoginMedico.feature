@@ -1,10 +1,10 @@
-@LoginArcheSalud @TobeAutomated @Loginmedico
+@LoginArcheSalud @TobeAutomated @LoginMedico
 Feature:Login
 
   Background:
     Given me encuentro en la pagina de ingreso medico de Arche Salud
 
-  @loginexitoso111 @TobeAutomated
+  @Loginexitoso111 @TobeAutomated
   Scenario Outline: Usuario medico logueado exitosamente
 
     And ingreso con el usuario <usuario> y contraseña <password>
