@@ -27,8 +27,8 @@
 
 		<!-- cucumber options -->
 		<cucumber.stepsDefinitions>--glue / </cucumber.stepsDefinitions>
-		<cucumber.hooks>--glue	com/crowdar/bdd/cukes/hooks</cucumber.hooks>
-		<cucumber.tags>@loginexitoso</cucumber.tags>
+		<cucumber.hooks>--glue com/crowdar/bdd/cukes/hooks</cucumber.hooks>
+		<cucumber.tags>@Loginexitoso</cucumber.tags>
 		<pretty.plugin>--plugin pretty</pretty.plugin>
 		<crowdar.cucumber.plugins>--plugin pretty --plugin com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter: --plugin com.crowdar.examples.listeners.CucumberListener:</crowdar.cucumber.plugins>
 		<crowdar.extent.host.name>LocalMachine</crowdar.extent.host.name>
@@ -125,7 +125,7 @@
 		<dependency>
 			<groupId>io.lippia</groupId>
 			<artifactId>core</artifactId>
-			<version>3.3.0.3</version>
+			<version>3.3.0.4</version>
 		</dependency>
 		<dependency>
 			<groupId>io.lippia.report</groupId>
@@ -166,15 +166,15 @@
 					</suiteXmlFiles>
 
 					<systemPropertyVariables>
-						<TEST_MANAGER_USERNAME></TEST_MANAGER_USERNAME>
-						<TEST_MANAGER_PASSWORD></TEST_MANAGER_PASSWORD>
-						<TEST_MANAGER_API_HOST>https://crowdaracademy.testmanager.lippia.io</TEST_MANAGER_API_HOST>
+						<TEST_MANAGER_USERNAME>rocontreras</TEST_MANAGER_USERNAME>
+						<TEST_MANAGER_PASSWORD>Lippia@Ro79</TEST_MANAGER_PASSWORD>
+						<TEST_MANAGER_API_HOST>https://crowdaracademy.testmanager.lippia.io/</TEST_MANAGER_API_HOST>
 						<TEST_MANAGER_API_PORT></TEST_MANAGER_API_PORT>
 						<TEST_MANAGER_RUN_NAME>TestArcheSaludAUTO</TEST_MANAGER_RUN_NAME>
-						<TEST_MANAGER_PROJECT_CODE>ARCHBAL</TEST_MANAGER_PROJECT_CODE>
+						<TEST_MANAGER_PROJECT_CODE>ARCHE</TEST_MANAGER_PROJECT_CODE>
 						<TEST_MANAGER_REPOSITORY_URL>https://github.com/archesoftwarestudio/lippia-crowdar-balance.git</TEST_MANAGER_REPOSITORY_URL>
 						<TEST_MANAGER_REPOSITORY_BRANCH>main</TEST_MANAGER_REPOSITORY_BRANCH>
-						<TEST_MANAGER_ACCESS_TOKEN>lIqg6kQ3PLmMINncRoBozhu1lxBbIBinhktkO1I059dYYPZ2n4+QXUDEbwiHHi1pSjdbFEsuHDRwMkmo0YIiq8AjrEMOm6Und+51GC4LCNev5ktNGA==</TEST_MANAGER_ACCESS_TOKEN>
+						<TEST_MANAGER_ACCESS_TOKEN>SO7yqjEZPCfAM3tQfIWiM4lOvH1rn/+ikaR8dcIVXY6k9tpjV5FvZbtU/54ffbik0/L+Oh6fLdPI4yk/x31wMUIB+30m</TEST_MANAGER_ACCESS_TOKEN>
 					</systemPropertyVariables>
 
 				</configuration>

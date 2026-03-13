@@ -13,6 +13,7 @@ public class LoginSteps extends PageSteps {
         LoginService.navegarWeb();
     }
 
+
     @And("^ingreso con el usuario (.*) y contraseña (.*)$")
     public void Login(String usuario, String password) {
         LoginService.ingresarUsuarioyContraseña(usuario, password);
@@ -26,5 +27,10 @@ public class LoginSteps extends PageSteps {
     @Then("^visualizo mensaje (.*) de ingreso incorrecto$")
     public void mensajeError(String mensaje) {
     LoginService.verificarMensajeError(mensaje);
+    }
+
+    @Given("me encuentro en la pagina de ingreso medico de Arche Salud")
+    public void meEncuentroEnLaPaginaDeIngresoMedicoDeArcheSalud() {
+        LoginService.navegarWeb2();
     }
 }
