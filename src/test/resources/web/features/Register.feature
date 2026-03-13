@@ -13,5 +13,5 @@ Feature: User Register
     Then visualizo la pagina del triage
     Examples:
 
-      | mail                   | pass  |
+      | mail                  | pass      |
       | tobiasfab30@gmail.com | 12345678@ |
