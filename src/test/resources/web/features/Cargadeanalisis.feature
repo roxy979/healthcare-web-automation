@@ -1,18 +1,18 @@
-Feature: #Here the title is described
-  Here the feature is described
+@Carga_de_analisis
+Feature: Cargá estudios médicos
+@Smoke @
+ Scenario Outline: Carga exitosas de estudios medicos
+  Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
+  When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
+  And el usuario hace click "Cargar resultados" en la seccion <seccion>
+  And el usuario selecciona una fecha del calendario 
+  And el usuario presiona el botón "Subir archivo"
+  And el usuario adjunta un archivo <extension> "valido"
+  And el usuario hace click en "Guardar" 
+  Then se muestra el mensaje "Estudio guardado correctamente" 
+  And se muestra el botón "Ver último archivo"
   
-  #Here the scenario is described
-  Scenario: scenario title
-    Given preconditions
-    When actions
-    Then validations
-      
-  #Here the scenario is described
-  Scenario Outline: scenario title <field> <field2>
-    Given preconditions
-    When actions
-    Then validations
-    
-    Examples:
-      | field | field2 |
-      | data  | data2  |
+  Examples:
+   | seccion		          | extension  |
+   | Análisis de orina    | png        |
+   | Análisis de sangre   | pdf        |
