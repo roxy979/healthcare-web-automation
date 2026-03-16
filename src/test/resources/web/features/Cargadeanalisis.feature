@@ -32,7 +32,6 @@ Feature: Cargá estudios médicos
 
 
 
-
    Scenario: Carga fallida de estudios medicos por archivo de análisis mayor a 5 MB
   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
   When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
