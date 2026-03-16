@@ -5,32 +5,33 @@ import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
-import lippia.web.services.LoginService;
+import lippia.web.constants.LoginPacienteconstants;
+import lippia.web.services.LoginMedicoService;
+import lippia.web.services.LoginPacienteService;
 
-public class LoginSteps extends PageSteps {
+public class LoginPacienteSteps extends PageSteps {
     @Given("me encuentro en la pagina Arche Salud")
     public void meEncuentroEnLaPaginaArcheSalud() {
-        LoginService.navegarWeb();
+        LoginPacienteService.navegarWeb();
     }
-
-
     @And("^ingreso con el usuario (.*) y contraseña (.*)$")
     public void Login(String usuario, String password) {
-        LoginService.ingresarUsuarioyContraseña(usuario, password);
+        LoginPacienteService.ingresarUsuarioyContraseña(usuario, password);
     }
 
     @When("^presiono boton Iniciar sesion$")
     public void presionoBotonIniciarSesion() {
-        LoginService.presionarBottonLogin();
+        LoginPacienteService.presionarBottonLogin();
     }
+
 
     @Then("^visualizo mensaje (.*) de ingreso incorrecto$")
     public void mensajeError(String mensaje) {
-    LoginService.verificarMensajeError(mensaje);
+    LoginPacienteService.verificarMensajeError(mensaje);
     }
 
-    @Given("me encuentro en la pagina de ingreso medico de Arche Salud")
-    public void meEncuentroEnLaPaginaDeIngresoMedicoDeArcheSalud() {
-        LoginService.navegarWeb2();
+    @Then("visualizo mensajes (.*) de validacion de campos")
+    public void visualizoMensajesMensajeDeValidacionDeCampos(String mensajeerror) {
+        LoginPacienteService.mensajeErrorValidacion(mensajeerror);
     }
 }

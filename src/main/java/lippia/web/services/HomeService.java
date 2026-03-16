@@ -5,9 +5,9 @@ import lippia.web.constants.Homeconstants;
 import org.testng.Assert;
 
 public class HomeService extends ActionManager {
-    public static void verificarHomePage(){
-        waitPresence(Homeconstants.TITLE_PAGE_XPATH);
-        Assert.assertTrue(getText(Homeconstants.TITLE_PAGE_XPATH).contains
-                ("Balance"),"No se encontro pagina");
-    }
+   public static void verificarHomePage(){
+       waitPresence(Homeconstants.INICIO_PAGE_XPATH);
+       String texto = getText(Homeconstants.INICIO_PAGE_XPATH);
+       Assert.assertTrue(texto.contains("Inicio"), "No se encontro pagina Home");
+}
 }
