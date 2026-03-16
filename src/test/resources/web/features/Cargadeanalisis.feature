@@ -1,6 +1,6 @@
 @Carga_de_analisis
 Feature: Cargá estudios médicos
- @Smoke @Happypath
+ @Smoke @Happypath @Regression 
  Scenario Outline: Carga exitosas de estudios medicos
    Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
    When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
@@ -32,21 +32,21 @@ Feature: Cargá estudios médicos
 
 
 
-   Scenario: Carga fallida de estudios medicos por archivo de análisis mayor a 5 MB
-  Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
-  When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
-  And el usuario presiona el botón "Cargar resultados" en la seccion <seccion>
-  And el usuario selecciona una fecha del calendario 
-  And el usuario presiona el botón "Subir archivo"
-  And el usuario adjunta un archivo  "archivo mayor a 5MB"
-  And el usuario presiona el botón "Guardar" 
-  Then se muestra el mensaje de error "El tamaño máximo por archivo es de 5MB" 
+ Scenario: Carga fallida de estudios medicos por archivo de análisis mayor a 5 MB
+   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
+   When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
+   And el usuario presiona el botón "Cargar resultados" en la seccion <seccion>
+   And el usuario selecciona una fecha del calendario 
+   And el usuario presiona el botón "Subir archivo"
+   And el usuario adjunta un archivo  "archivo mayor a 5MB"
+   And el usuario presiona el botón "Guardar" 
+   Then se muestra el mensaje de error "El tamaño máximo por archivo es de 5MB" 
   
-  Scenario Outline: Despliegue exitoso de las secciones de informacion 
-  Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
-  When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
-  And el usuario presiona para desplegar la seccion de informacion  <seccion>
-  Then se muestra el mensaje con la informacion <mensaje_informativo> 
+Scenario Outline: Despliegue exitoso de las secciones de informacion 
+   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
+   When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
+   And el usuario presiona para desplegar la seccion de informacion  <seccion>
+   Then se muestra el mensaje con la informacion <mensaje_informativo> 
   
   Examples:
    | seccion		                     | mensaje_informativo                                                                                                                                                                                                                                                                               |
