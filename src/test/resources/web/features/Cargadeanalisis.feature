@@ -17,6 +17,7 @@ Feature: Cargá estudios médicos
    | Análisis de orina    | png        |
    | Análisis de sangre   | pdf        |
    
+ @Fallido @Regression   
  Scenario Outline: Carga fallida de estudios medicos por <motivo>
    Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
    When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
