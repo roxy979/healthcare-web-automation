@@ -5,7 +5,7 @@ Feature: Cargá estudios médicos
 Background: 
   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
  
- @Smoke @Happypath @Regression 
+ @Smoke @Happypath @Regression @Candidate
  Scenario Outline: Carga exitosas de estudios medicos
    When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
    And el usuario presiona el botón "Cargar resultados" en la seccion <seccion>
