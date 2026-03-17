@@ -2,7 +2,10 @@ package lippia.web.services;
 
 import com.crowdar.core.actions.ActionManager;
 import lippia.web.constants.RegisterConstants;
+import org.openqa.selenium.WebElement;
 import org.testng.Assert;
+
+import java.util.List;
 
 public class RegisterService extends ActionManager{
     public static void clickBotonPageLogin(){
@@ -30,8 +33,15 @@ public class RegisterService extends ActionManager{
         Assert.assertTrue(waitPresence(RegisterConstants.TITLE_TRIAGE_XPATH).isDisplayed(),"El usuario no visualiza la pagina del triage");
     }
 
-    public static void verificarLeyenda(String pLeyenda){
-        waitPresence(RegisterConstants.TITLE_ERROR_MESSAGE_XPATH).isDisplayed();
-        junit.framework.Assert.assertEquals("El mensaje no es el esperado", pLeyenda, getElement(RegisterConstants.TITLE_ERROR_MESSAGE_XPATH).getText());
+    public static void verificarLeyenda(String pLeyenda) {
+        WebElement element = waitPresence(RegisterConstants.ERROR_MESSAGES_XPATH);
+
+        Assert.assertTrue(element.isDisplayed(), "El mensaje no está visible");
+
+        Assert.assertEquals(
+                element.getText().trim(),
+                pLeyenda.trim(),
+                "El mensaje no es el esperado"
+        );
     }
 }

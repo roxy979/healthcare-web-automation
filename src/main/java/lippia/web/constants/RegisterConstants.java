@@ -7,6 +7,5 @@ public class RegisterConstants {
     public static final String EMAIL_FIELD_XPATH = "xpath://*[@id=\"root\"]/ion-app/ion-router-outlet/div[2]/ion-content/div/div[1]/div[2]/ion-list/div[2]/input";
     public static final String PASSWORD_FIELD_XPATH = "xpath://*[@id=\"root\"]/ion-app/ion-router-outlet/div[2]/ion-content/div/div[1]/div[2]/ion-list/div[3]/div[1]/input";
     public static final String TITLE_TRIAGE_XPATH = "xpath://*[@id=\"root\"]/ion-app/ion-router-outlet/ion-router-outlet/div/ion-content/div/div[1]/div[1]/div[2]/h3";
-    public static final String TITLE_ERROR_MESSAGE_XPATH = "xpath://*[@id=\"root\"]/ion-app/ion-router-outlet/div/ion-content/div/div[1]/div[2]/ion-text";
-
+    public static final String ERROR_MESSAGES_XPATH = "xpath://ion-text[contains(@class,'error')]";
 }
