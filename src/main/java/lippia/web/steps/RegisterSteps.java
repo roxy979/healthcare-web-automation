@@ -1,12 +1,9 @@
 package lippia.web.steps;
 
 import com.crowdar.core.PageSteps;
-import cucumber.api.PendingException;
 import io.cucumber.java.en.And;
-import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
-import lippia.web.services.LoginService;
 import lippia.web.services.RegisterService;
 
 public class RegisterSteps extends PageSteps {
@@ -39,5 +36,10 @@ public class RegisterSteps extends PageSteps {
     @Then("visualizo la pagina del triage")
     public void visualizoLaPaginaDelTriage() {
         RegisterService.visualizarPagTriage();
+    }
+
+    @Then("^visualizo la leyenda (.*)$")
+    public void visualizoLaLeyenda(String pLeyenda) {
+        RegisterService.verificarLeyenda(pLeyenda);
     }
 }

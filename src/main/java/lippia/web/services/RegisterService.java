@@ -30,4 +30,8 @@ public class RegisterService extends ActionManager{
         Assert.assertTrue(waitPresence(RegisterConstants.TITLE_TRIAGE_XPATH).isDisplayed(),"El usuario no visualiza la pagina del triage");
     }
 
+    public static void verificarLeyenda(String pLeyenda){
+        waitPresence(RegisterConstants.TITLE_ERROR_MESSAGE_XPATH).isDisplayed();
+        junit.framework.Assert.assertEquals("El mensaje no es el esperado", pLeyenda, getElement(RegisterConstants.TITLE_ERROR_MESSAGE_XPATH).getText());
+    }
 }
