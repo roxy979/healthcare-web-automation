@@ -40,7 +40,7 @@ Background:
 @Regression @Sadpath @Validation @Upload @FileSize
  Scenario: Carga fallida de estudios medicos por archivo de análisis mayor a 5 MB
    When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
-   And el usuario presiona el botón "Cargar resultados" en la seccion <seccion>
+   And el usuario presiona el botón "Cargar resultados" en la seccion "Analisis de Sangre"
    And el usuario selecciona una fecha del calendario 
    And el usuario presiona el botón "Subir archivo"
    And el usuario adjunta un archivo  "archivo mayor a 5MB"
@@ -50,7 +50,7 @@ Background:
  @Regression @Sadpath @FileLimit @Validation @Upload
   Scenario: Carga fallida de estudios por superar la cantidad máxima de archivos permitidos
    When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
-   And el usuario presiona el botón "Cargar resultados" en la seccion <seccion>
+   And el usuario presiona el botón "Cargar resultados" en la seccion "Analisis de orina"
    And el usuario selecciona una fecha del calendario 
    And el usuario presiona el botón "Subir archivo"
    And el usuario adjunta dos archivo  "dos archivos png"
