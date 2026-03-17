@@ -15,3 +15,4 @@ Feature: User Register
 
       | mail                  | pass      |
       | tobiasfab30@gmail.com | 12345678@ |
+
