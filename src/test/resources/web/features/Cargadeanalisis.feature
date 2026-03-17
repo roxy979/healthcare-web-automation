@@ -1,4 +1,4 @@
-@Carga_de_analisis
+@Cargadeanalisis
 
 Feature: Cargá estudios médicos
 
