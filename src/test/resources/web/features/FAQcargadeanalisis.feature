@@ -1,3 +1,4 @@
+@Consulta @FAQ @Happypath
 
 Feature: Consulta de FAQ en sección "Cargar resultados" 
 
