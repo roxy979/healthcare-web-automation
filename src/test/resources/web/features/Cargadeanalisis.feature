@@ -58,7 +58,7 @@ Background:
    Then se muestra el mensaje de error "El número máximo de archivos es 1" 
    
   @Regression @SadPath @Upload @Validation @DateValidation
-  Scenario: Carga de estudio con fecha mayor a 90 días 
+  Scenario: Carga fallida de estudio con fecha mayor a 90 días 
    When el usuario presiona el botón "Cargar resultados" 
    And el usuario selecciona la sección "Análisis de orina" 
    And el usuario adjunta un archivo válido de análisis de orina con fecha del año 2023 
