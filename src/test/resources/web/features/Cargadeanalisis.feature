@@ -64,5 +64,5 @@ Background:
    And el usuario adjunta un archivo válido de análisis de orina con fecha del año 2023 
    And el usuario presiona el botón "Guardar"
    Then el sistema debería rechazar el archivo por superar los 90 días de vigencia 
-   And se debería mostrar el mensaje de error "El estudio supera los 90 días de vigencia"
+   And se muestra el mensaje de error "El estudio supera los 90 días de vigencia"
   
