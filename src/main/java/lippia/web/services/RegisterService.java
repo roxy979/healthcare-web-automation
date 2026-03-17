@@ -21,6 +21,7 @@ public class RegisterService extends ActionManager{
         click(RegisterConstants.BUTTON_CREATE_ACCOUNT_XPATH);
     }
 
+
     public static void setCampoMail(String mail){
         waitPresence(RegisterConstants.EMAIL_FIELD_XPATH).isDisplayed();
         setInput(RegisterConstants.EMAIL_FIELD_XPATH, mail);
@@ -29,8 +30,9 @@ public class RegisterService extends ActionManager{
         waitPresence(RegisterConstants.PASSWORD_FIELD_XPATH).isDisplayed();
         setInput(RegisterConstants.PASSWORD_FIELD_XPATH, pass);
     }
-    public static void visualizarPagTriage(){
-        Assert.assertTrue(waitPresence(RegisterConstants.TITLE_TRIAGE_XPATH).isDisplayed(),"El usuario no visualiza la pagina del triage");
+    public static void visualizarHomePage() {
+        WebElement element = waitPresence(RegisterConstants.TITLE_HOME_PAGE_XPATH);
+        Assert.assertTrue(element.isDisplayed(),"El usuario no se encuentra en la home page");
     }
 
     public static void verificarLeyenda(String pLeyenda) {

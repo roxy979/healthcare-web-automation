@@ -10,11 +10,11 @@ Feature: User Register
     And seteo el campo email con <mail>
     And seteo el campo password con <pass>
     When hago click en el boton Crear Cuenta
-    Then visualizo la pagina del triage
+    Then visualizo la home page
     Examples:
 
       | mail                        | pass      |
-      | tobiasfab30@gmail.com       | 12345678@ |
+      | tobias_fabi30@gmail.com     | 12345678@ |
       | tobias_fabian30@hotmail.com | 12345678@ |
 
   @Registro @RegistroFallido @Smoke @Automated @Tobias
@@ -36,6 +36,6 @@ Feature: User Register
     And seteo el campo password con <pass>
     Then visualizo la leyenda <leyend>
     Examples:
-      | mail                      | pass        | leyend                                                      |
-      | 3                         | Tobiasxp44@ | Email invalido                                              |
-      | tobias.fabiaan0@gmail.com | 1           | La contraseña debe tener al menos un caracter especial      |
+      | mail                      | pass        | leyend                                                 |
+      | 3                         | Tobiasxp44@ | Email invalido                                         |
+      | tobias.fabiaan0@gmail.com | 1           | La contraseña debe tener al menos un caracter especial |

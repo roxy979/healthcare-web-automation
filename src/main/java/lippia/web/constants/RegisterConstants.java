@@ -6,6 +6,6 @@ public class RegisterConstants {
     public static final String BUTTON_CREATE_ACCOUNT_XPATH = "xpath://ion-button[normalize-space()='Crear cuenta']";
     public static final String EMAIL_FIELD_XPATH = "xpath://*[@id=\"root\"]/ion-app/ion-router-outlet/div[2]/ion-content/div/div[1]/div[2]/ion-list/div[2]/input";
     public static final String PASSWORD_FIELD_XPATH = "xpath://*[@id=\"root\"]/ion-app/ion-router-outlet/div[2]/ion-content/div/div[1]/div[2]/ion-list/div[3]/div[1]/input";
-    public static final String TITLE_TRIAGE_XPATH = "xpath://*[@id=\"root\"]/ion-app/ion-router-outlet/ion-router-outlet/div/ion-content/div/div[1]/div[1]/div[2]/h3";
+    public static final String TITLE_HOME_PAGE_XPATH = "xpath://*[@id=\"homePage\"]/ion-content/div";
     public static final String ERROR_MESSAGES_XPATH = "xpath://ion-text[contains(@class,'error')]";
 }
