@@ -1,6 +1,7 @@
 @Cargadeanalisis @Mika
 
 Feature: Cargá estudios médicos
+
 Background: 
   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
  
