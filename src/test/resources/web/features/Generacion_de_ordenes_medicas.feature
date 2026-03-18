@@ -1,4 +1,4 @@
-@Ordenes @Medicas @Regression
+@Ordenes @Medicas @Regression @Mika
 Feature: Generación de órdenes médicas
  @Smoke @HappyPath 
  Scenario Outline: Generacion exitosa de orden médica para analisis 

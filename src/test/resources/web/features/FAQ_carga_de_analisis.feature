@@ -1,4 +1,4 @@
-@Consulta @FAQ @Happypath @Regression
+@Consulta @FAQ @Happypath @Regression @Mika
 
 Feature: Consulta de FAQ en sección "Cargar resultados" 
 

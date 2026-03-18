@@ -1,4 +1,4 @@
-@Coverage @Regression 
+@Coverage @Regression @Mika
 Feature:Cobertura obra social 
  
   @Smoke @HappyPath @Regression @Coverage @Validation @UI
