@@ -1,5 +1,5 @@
 @Ordenes @Medicas @Regression @Mika
-Feature: Generación de órdenes médicas utilizando
+Feature: Generación de órdenes médicas 
  @Smoke @HappyPath 
  Scenario Outline: Generacion exitosa de orden médica utilizando cobertura personal
    Given el usuario se encuentra en la pantalla "Generá tus órdenes médicas"
