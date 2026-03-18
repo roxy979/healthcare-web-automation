@@ -1,7 +1,6 @@
 @Cargadeanalisis @Mika
 
 Feature: Cargá estudios médicos
-
 Background: 
   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
  
@@ -12,7 +11,7 @@ Background:
    And el usuario selecciona una fecha del calendario 
    And el usuario presiona el botón "Subir archivo"
    And el usuario adjunta un archivo <extension> "valido"
-   And el usuario presiona el botón en "Guardar" 
+   And el usuario presiona el botón "Guardar" 
    Then se muestra el mensaje "Estudio guardado correctamente" 
    And se muestra el botón "Ver último archivo"
   
