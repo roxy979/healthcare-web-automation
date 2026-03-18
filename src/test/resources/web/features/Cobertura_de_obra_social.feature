@@ -45,13 +45,13 @@ Feature:Cobertura obra social
   
   @Regression @Search @UI @HappyPath
 Scenario: Limpieza exitosa del campo de búsqueda sin resultados
-  Given el usuario realizó una búsqueda sin resultados
-  When el usuario presiona el boton "limpieza de texto" 
-  Then el sistema vuelve a mostrar la lista completa
+   Given el usuario realizó una búsqueda sin resultados
+   When el usuario presiona el boton "limpieza de texto" 
+   Then el sistema vuelve a mostrar la lista completa
   
   @Regression @Search @Performance @HappyPath
 Scenario: Busqueda exitosa en dos segundo
-  Given el usuario se encuentra en el selector de obra social
-  When el usuario ingresa un término de búsqueda "Med"
-  Then se muestran resultados en menos de 2 segundos
+   Given el usuario se encuentra en el selector de obra social
+   When el usuario ingresa un término de búsqueda "Med"
+   Then se muestran resultados en menos de 2 segundos
   
