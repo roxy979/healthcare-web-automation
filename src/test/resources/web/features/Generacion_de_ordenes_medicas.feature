@@ -1,18 +1,29 @@
-Feature: #Here the title is described
-  Here the feature is described
-  
-  #Here the scenario is described
-  Scenario: scenario title
-    Given preconditions
-    When actions
-    Then validations
-      
-  #Here the scenario is described
-  Scenario Outline: scenario title <field> <field2>
-    Given preconditions
-    When actions
-    Then validations
-    
+@Ordenes @Medicas
+Feature: Generación de órdenes médicas
+ @Smoke @Regression @HappyPath 
+ Scenario Outline: Generacion exitosa de orden médica para analisis 
+   Given el usuario se encuentra en la pantalla "Generá tus órdenes médicas"
+    And tiene una cobertura médica activa
+    When el usuario selecciona <tipo_de_analisis>
+    And hace clic en "Ver orden médica"
+    Then se abre una nueva pestaña del navegador
+    And la orden médica se muestra en formato PDF
+
     Examples:
-      | field | field2 |
-      | data  | data2  |
+      | tipo_de_analisis     |
+      | Análisis de sangre   |
+      | Análisis de orina    |
+	  
+ Scenario Outline: Generacion exitosa de orden médica utilizando cobertura predeterminada
+  Given el usuario se encuentra en la pantalla "Generá tus órdenes médicas"
+  And no tiene una cobertura médica activa
+  When el usuario selecciona <tipo_de_analisis>
+  And hace clic en "Ver orden médica"
+  Then el sistema asigna la cobertura "Plan Medico Obligatorio(PMO)"
+  And se abre una nueva pestaña del navegador
+  And la orden médica se muestra en formato PDF
+	  
+    Examples:
+      | tipo_de_analisis     |
+      | Análisis de sangre   |
+      | Análisis de orina    |
