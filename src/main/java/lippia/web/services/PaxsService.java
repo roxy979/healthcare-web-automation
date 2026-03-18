@@ -21,7 +21,6 @@ public class PaxsService extends ActionManager {
     }
 
     public static void presionarBotonExpediente(){
-
         click(Paxsconstants.BUTTON_EXPEDIENTE_XPATH);
     }
 }

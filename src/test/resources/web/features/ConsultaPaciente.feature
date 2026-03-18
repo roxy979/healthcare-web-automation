@@ -1,4 +1,4 @@
-@Pacientes @ToBeAutomated @Roxana
+@Pacientes @ToBeAutomated @Ro
 Feature:Pacientes
 
  Background:

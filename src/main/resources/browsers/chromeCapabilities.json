@@ -1,35 +1,9 @@
 {
-<<<<<<< HEAD
-	"browserName": "chrome",
-	"goog:chromeOptions": {
-		"args": [
-			"--incognito",
-			"disable-infobars",
-			"--no-sandbox",
-			"--disable-dev-shm-usage",
-			"--test-type",
-			"--ignore-certificate-errors",
-			"--start-maximized",
-			"--disable-blink-features=AutomationControlled",
-			"--disable-notifications",
-			"--disable-save-password-bubble"
-		],
-		"extensions": [],
-		"prefs": {
-			"printing.enabled": false,
-			"credentials_enable_service": false,
-			"profile.password_manager_enabled": false
-		}
-	},
-	"platform": "ANY",
-	"recordVideo": "false"
-}
-
-=======
   "browserName": "chrome",
   "goog:chromeOptions": {
     "args": [
-      "disable-infobars",
+      "--incognito",
+      "--disable-infobars",
       "--no-sandbox",
       "--disable-dev-shm-usage",
       "--test-type",
@@ -37,8 +11,7 @@
       "--start-maximized",
       "--disable-blink-features=AutomationControlled",
       "--disable-notifications",
-      "--disable-popup-blocking",
-      "--incognito"
+      "--disable-popup-blocking"
     ],
     "extensions": [],
     "prefs": {
@@ -50,4 +23,3 @@
   "platform": "ANY",
   "recordVideo": "false"
 }
->>>>>>> 7cc2f14d26e98c179a9c4b24ee9d3b8a28bfe94e
