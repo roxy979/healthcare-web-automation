@@ -13,6 +13,7 @@ Feature: Generación de órdenes médicas
       | tipo_de_analisis     |
       | Análisis de sangre   |
       | Análisis de orina    |
+      
  @HappyPath @Smoke
  Scenario Outline: Generacion exitosa de orden médica utilizando cobertura predeterminada
   Given el usuario se encuentra en la pantalla "Generá tus órdenes médicas"
