@@ -1,6 +1,6 @@
-@Ordenes @Medicas
+@Ordenes @Medicas @Regression
 Feature: Generación de órdenes médicas
- @Smoke @Regression @HappyPath 
+ @Smoke @HappyPath 
  Scenario Outline: Generacion exitosa de orden médica para analisis 
    Given el usuario se encuentra en la pantalla "Generá tus órdenes médicas"
     And tiene una cobertura médica activa
@@ -13,7 +13,7 @@ Feature: Generación de órdenes médicas
       | tipo_de_analisis     |
       | Análisis de sangre   |
       | Análisis de orina    |
-	  
+ @HappyPath @Smoke
  Scenario Outline: Generacion exitosa de orden médica utilizando cobertura predeterminada
   Given el usuario se encuentra en la pantalla "Generá tus órdenes médicas"
   And no tiene una cobertura médica activa
