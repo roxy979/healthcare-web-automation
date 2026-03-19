@@ -11,14 +11,3 @@ Feature:Agenda
     And presiono icono Eliminar
     And presiono boton Aceptar
     Then verifico que se elimino horario
-
-
-
-
-
-
-
-
-
-
-

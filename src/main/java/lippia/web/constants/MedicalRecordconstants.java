@@ -1,6 +1,6 @@
 package lippia.web.constants;
 
-public class Expedienteconstants {
+public class MedicalRecordconstants {
     public static final String TITLE_EXPEDIENTE_XPATH ="xpath://*[contains(text(),'Expediente')]";
     public static final String TITLE_INF_PERSONAL_XPATH ="xpath://*[contains(text(),'Información Personal')]";
     public static final String EDIT_BUTTON_XPATH ="xpath://button[.//*[name()='path' and contains(@d,'M18.5')]]";
@@ -28,5 +28,8 @@ public class Expedienteconstants {
     public static final String BUTTON_DATOS_CANCELAR_XPATH ="xpath://input[@name='weight']/ancestor::form//button[@type='button' and normalize-space()='Cancelar']";
     public static final String TOAST_IA_SUCCESS_XPATH = "xpath://div[contains(.,'Información antropométrica creada')]";
     public static final String MODAL_ANTROPOMETRICO_XPATH = "xpath://div[contains(@class,'modal') and contains(., 'Crear datos antropométricos')]";
+    public static final String BUTTON_PLANFARMAC_XPATH = "xpath://button[.//span[text()='Plan farmacológico']]";
+    public static final String REVISAR_TRIAGUE_XPATH ="xpath://h3[.//span[contains(text(),'Primer paso - Revisar triage')]]";
+    public static final String BUTTON_ORDENES_XPATH = "xpath://button[.//span[text()='Órdenes']]";
 
 }

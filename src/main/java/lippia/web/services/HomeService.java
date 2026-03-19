@@ -10,4 +10,8 @@ public class HomeService extends ActionManager {
        String texto = getText(Homeconstants.INICIO_PAGE_XPATH);
        Assert.assertTrue(texto.contains("Inicio"), "No se encontro pagina Home");
 }
+    public static void clickCargarEstudiosMedicos() {
+        click(Homeconstants.BUTTON_ESTMEDICO_XPATH);
+    }
+
 }

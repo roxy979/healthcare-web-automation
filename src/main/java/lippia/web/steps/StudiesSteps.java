@@ -1,0 +1,25 @@
+package lippia.web.steps;
+
+import io.cucumber.java.en.And;
+import io.cucumber.java.en.When;
+import lippia.web.services.StudiesService;
+
+public class StudiesSteps {
+    @When("realizo la carga de analisis de sangre")
+    public void CargaDeAnalisisDeSangre() {
+        StudiesService.clickCargarAnalisisSangre();
+    }
+
+   /* @And("presiono boton subir archivo")
+    public void clickSubirArchivo(String archivo) {
+       /* @And("El usuario importa el archivo {}")
+        public void elUsuarioImportaElArchivoLoteCargaMasivaTxt(String archivo) {
+            ExpedienteService.uploadFile(nombre archivo);
+        }
+        StudiesService.clickSubirArchivoSangre();
+    }*/
+    @And("El usuario importa el archivo {}")
+    public void elUsuarioImportaElArchivo(String archivo) {
+        StudiesService.uploadFile(archivo);
+    }
+}

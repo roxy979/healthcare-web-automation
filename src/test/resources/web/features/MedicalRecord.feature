@@ -77,4 +77,11 @@ Feature:Expedientes Clinicos
   Scenario: Revisar Triague y aprobarlo
 
    When cuando presiono la solapa Plan Farmacologico
-   And visualizo
+   And presiono boton para revisar triague
+
+@Ordenes
+
+Scenario: Validar que no existen ordenes existentes
+
+ When cuando presiono la solapa Ordenes
+ Then visualizo que no existen ordenes registradas
