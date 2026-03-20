@@ -29,7 +29,7 @@ public class MedicalRecordconstants {
     public static final String TOAST_IA_SUCCESS_XPATH = "xpath://div[contains(.,'Información antropométrica creada')]";
     public static final String MODAL_ANTROPOMETRICO_XPATH = "xpath://div[contains(@class,'modal') and contains(., 'Crear datos antropométricos')]";
     public static final String BUTTON_PLANFARMAC_XPATH = "xpath://button[.//span[text()='Plan farmacológico']]";
-    public static final String REVISAR_TRIAGUE_XPATH ="xpath://h3[.//span[contains(text(),'Primer paso - Revisar triage')]]";
+
     public static final String BUTTON_ORDENES_XPATH = "xpath://button[.//span[text()='Órdenes']]";
 
 }

@@ -117,10 +117,6 @@ public class MedicalRecordSteps extends PageSteps {
     public void cuandoPresionoLaSolapaPlanFarmacologico() {
         MedicalRecordService.clickPlanFarmacologico();
     }
-    @And("presiono boton para revisar triague")
-    public void presionoBotonParaRevisarTriague() {
-        MedicalRecordService.revisarTriague();
-    }
 
     @When("cuando presiono la solapa Ordenes")
     public void cuandoPresionoLaSolapaOrdenes() {

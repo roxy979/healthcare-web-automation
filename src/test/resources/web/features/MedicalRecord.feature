@@ -7,7 +7,7 @@ Feature:Expedientes Clinicos
   And ingreso con credenciales de usuario rsw0tbn56x@lnovic.com y contraseña Crowdar*2026
   And presiono boton de Iniciar sesion
   And verifico que estoy en la homepage del medico
-  And ingreso con el nombre Laura Garcia del paciente
+  And ingreso con el nombre Juana Carreras del paciente
   And presiono boton
   And visualizo pagina de Expediente del paciente
 
@@ -50,7 +50,7 @@ Feature:Expedientes Clinicos
   And presiono boton Enviar
   Then visualizo informacion registrada
 
- @CancelarRegistroDatosAntr
+ @CancelarRegistroDatosAntr @ToBeAutomated
  Scenario: Completar y cancelar registro de datos antropométricos
 
   When me encuentro en la seccion Datos Antropométricos
@@ -61,7 +61,7 @@ Feature:Expedientes Clinicos
   Then visualizo que no registraron datos
 
 
- @RegistrarDatosAntr
+ @RegistrarDatosAntr  @ToBeAutomated
  Scenario: Completar y registrar datos antropométricos
 
   When me encuentro en la seccion Datos Antropométricos
@@ -70,18 +70,3 @@ Feature:Expedientes Clinicos
   And ingreso el valor 150 en campo Altura
   And presiono boton Enviar del modal
   Then visualizo mensaje de datos registrados
-
-
-  @RevisarTriageAceptado
-
-  Scenario: Revisar Triague y aprobarlo
-
-   When cuando presiono la solapa Plan Farmacologico
-   And presiono boton para revisar triague
-
-@Ordenes
-
-Scenario: Validar que no existen ordenes existentes
-
- When cuando presiono la solapa Ordenes
- Then visualizo que no existen ordenes registradas

@@ -8,6 +8,6 @@ Feature:Pacientes
   And verifico que estoy en la homepage del medico
 
  Scenario: Buscar Paciente
-  When ingreso con el nombre ROSANA CORTEZ del paciente
+  When ingreso con el nombre Mario Casas del paciente
   And presiono boton
   Then visualizo pagina de Expediente del paciente

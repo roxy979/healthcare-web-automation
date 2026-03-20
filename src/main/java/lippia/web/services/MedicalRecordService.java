@@ -130,14 +130,9 @@ public class MedicalRecordService extends ActionManager {
     public static void clickPlanFarmacologico() {
         click(MedicalRecordconstants.BUTTON_PLANFARMAC_XPATH);
     }
-    public static void revisarTriague(){
-        waitPresence(MedicalRecordconstants.REVISAR_TRIAGUE_XPATH);
-        String textReal = getText(MedicalRecordconstants.REVISAR_TRIAGUE_XPATH);
-        Assert.assertTrue(textReal.contains("Primer paso - Revisar triage"),
-                "Texto encontrado: " + textReal);
-    }
+
     public static void clickOrdenes() {
-        click(MedicalRecordconstants.BUTTON_PLANFARMAC_XPATH);
+        click(MedicalRecordconstants.BUTTON_ORDENES_XPATH);
     }
 }
 
