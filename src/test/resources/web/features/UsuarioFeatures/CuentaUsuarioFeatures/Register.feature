@@ -1,5 +1,5 @@
 @Registro
-Feature: User Register
+Feature: Registro usuario
 
   Background:
     Given me encuentro en la pagina Arche Salud
@@ -13,9 +13,9 @@ Feature: User Register
     Then visualizo la home page
     Examples:
 
-      | mail                        | pass      |
-      | tobias_fabi30@gmail.com     | 12345678@ |
-      | tobias_fabian30@hotmail.com | 12345678@ |
+      | mail                            | pass      |
+      | crowdarArche@gmail.com          | 12345678@ |
+      | crowdarArchePruebas@hotmail.com | 12345678@ |
 
   @Registro @RegistroFallido @Smoke @Automated @Tobias
   Scenario Outline: Registro usuario fallido con mail ya registrado
@@ -26,8 +26,8 @@ Feature: User Register
     Then visualizo la leyenda <leyend>
     Examples:
 
-      | mail                      | pass        | leyend                                                      |
-      | tobias.fabiaan0@gmail.com | Tobiasxp44@ | Este email ya está registrado, intenta con inicio de sesión |
+      | mail                   | pass      | leyend                                                      |
+      | archeTesting@gmail.com | 01234567@ | Este email ya está registrado, intenta con inicio de sesión |
 
   @Registro @RegistrosFallidos @Smoke @Automated @Tobias
   Scenario Outline: Registro de usuario fallido por campos incompletos
@@ -36,6 +36,6 @@ Feature: User Register
     And seteo el campo password con <pass>
     Then visualizo la leyenda <leyend>
     Examples:
-      | mail                      | pass        | leyend                                                 |
-      | 3                         | Tobiasxp44@ | Email invalido                                         |
-      | tobias.fabiaan0@gmail.com | 1           | La contraseña debe tener al menos un caracter especial |
+      | mail                   | pass      | leyend                                                 |
+      | 3                      | 01234567@ | Email invalido                                         |
+      | archeTesting@gmail.com | 1         | La contraseña debe tener al menos un caracter especial |
