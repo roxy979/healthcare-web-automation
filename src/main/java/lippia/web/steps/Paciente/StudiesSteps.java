@@ -1,6 +1,8 @@
 package lippia.web.steps.Paciente;
 
+import cucumber.api.PendingException;
 import io.cucumber.java.en.And;
+import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import lippia.web.services.Paciente.StudiesService;
 
@@ -26,5 +28,10 @@ public class StudiesSteps {
     @When("realizo la carga de analisis de orina")
     public void CargaDeAnalisisDeOrina() {
         StudiesService.clickCargarAnalisisOrina();
+    }
+
+    @Then("visualizo la proyeccion")
+    public void visualizoLaProyeccion() {
+
     }
 }

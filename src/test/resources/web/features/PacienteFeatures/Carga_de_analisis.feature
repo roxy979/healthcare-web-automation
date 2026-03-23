@@ -15,7 +15,7 @@ Background:
    And el usuario presiona el botón "Guardar" 
    Then se muestra el mensaje "Estudio guardado correctamente" 
    And se muestra el botón "Ver último archivo"
-  
+
   Examples:
    | seccion		          | extension  |
    | Análisis de orina    | png        |
