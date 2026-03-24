@@ -3,7 +3,7 @@
 Feature: Consulta de FAQ en sección "Cargar resultados" 
 
  Scenario Outline: Despliegue exitoso de las secciones de informacion 
-   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
+   Given el usuario completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
    When el usuario presiona el botón "Cargar resultados" en la pagina "home" 
    And el usuario presiona para desplegar la seccion de informacion  <seccion>
    Then se muestra el mensaje con la informacion <mensaje_informativo> 
