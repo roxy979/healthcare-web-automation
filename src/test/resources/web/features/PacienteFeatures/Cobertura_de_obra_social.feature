@@ -4,7 +4,7 @@ Feature:Cobertura obra social
  
   @Smoke @HappyPath @Regression @Coverage @Validation @UI
  Scenario: Carga exitosa de nueva cobertura médica
-   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
+   Given el usuario completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
    When el usuario presiona el botón "Generar orden" en la pagina "home" 
    And el usuario presiona el botón "Cambiar cobertura" en la seccion "Plan medico obligatorio"
    And el usuario presiona el botón "Agregar cobertura" 
@@ -18,7 +18,7 @@ Feature:Cobertura obra social
    
   @Smoke @Regression @HappyPath @Coverage @Delete @UI @Critical
  Scenario: Eliminacion exitosa de cobertura médica
-   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
+   Given el usuario completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
    When el usuario presiona el botón "Generar orden" en la pagina "home" 
    And el usuario presiona el botón "Cambiar cobertura" en la seccion "Plan medico obligatorio"
    And el usuario presiona el botón "Eliminar" 
@@ -26,7 +26,7 @@ Feature:Cobertura obra social
  
  @Smoke @Regression @HappyPath @Coverage @SetDefault @UI
  Scenario: Eleccion exitosa de cobertura médica predeterminada
-   Given el usuario es nuevo y completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
+   Given el usuario completo el triage, se encuentra en la pagina home (https://app.vivibalance.com/t/home)
    When el usuario presiona el botón "Generar orden" en la pagina "home" 
    And el usuario presiona el botón "Cambiar cobertura" en la seccion "Plan medico obligatorio"
    And el usuario presiona el botón "Elegir como predeterminada" 
