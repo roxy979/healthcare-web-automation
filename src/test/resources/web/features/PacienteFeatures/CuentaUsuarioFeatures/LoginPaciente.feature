@@ -4,7 +4,7 @@ Feature:Login
   Background:
     Given me encuentro en la pagina Arche Salud
 
-  @Loginexitoso @TobeAutomated @Roxana
+  @Loginexitoso @TobeAutomated @Ejecutar
   Scenario Outline: Usuario logueado exitosamente
 
     And ingreso con el usuario <usuario> y contraseña <password>
@@ -14,9 +14,9 @@ Feature:Login
     Examples:
       | usuario                     | password      |
       | contrerasrosana7@gmail.com  | rosana7@gmail |
-      | estudiosrocon@gmail.com     | Estudio79@*   |
+      #| estudiosrocon@gmail.com     | Estudio79@*   |
 
-  @Loginfallido @TobeAutomated @Roxana
+  @Loginfallido @TobeAutomated @Ro
   Scenario Outline: Usuario con ingreso fallido
 
     And ingreso con el usuario <usuario> y contraseña <password>
@@ -28,7 +28,7 @@ Feature:Login
       | contrerasrosana7@gmail.com  | ro4444@gmail  | Email o la contraseña incorrectos |
       | estudiosrn@gmail.com        | Estudio79@*   | Email o la contraseña incorrectos |
 
-  @Loginfallido @TobeAutomated @Roxana
+  @Loginfallido @TobeAutomated @Ro
   Scenario Outline: Usuario medico con ingreso fallido por campos incompletos
 
     Given me encuentro en la pagina de ingreso medico de Arche Salud

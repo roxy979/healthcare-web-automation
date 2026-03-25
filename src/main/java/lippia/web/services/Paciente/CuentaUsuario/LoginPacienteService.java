@@ -15,6 +15,7 @@ public class LoginPacienteService extends ActionManager {
     }
 
     public static void ingresarUsuarioyContraseña(String usuario,String password){
+        click(LoginPacienteconstants.BUTTON_IMAG_XPATH);
         setInput(LoginPacienteconstants.INPUT_EMAIL_XPATH,usuario);
         setInput(LoginPacienteconstants.INPUT_PASSWORD_XPATH,password);
     }

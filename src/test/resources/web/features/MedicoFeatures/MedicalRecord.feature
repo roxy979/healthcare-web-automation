@@ -31,7 +31,7 @@ Feature:Expedientes Clinicos
   Then visualizo el formulario sin cambios
 
 
- @RegistrarDatos @TobeAutomated @Roxana
+ @RegistrarDatos @TobeAutomated @Ro
  Scenario: Completar y registrar informacion personal del paciente
 
   When me encuentro en la seccion Informacion personal

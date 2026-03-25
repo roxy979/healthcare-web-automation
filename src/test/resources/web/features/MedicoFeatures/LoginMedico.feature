@@ -1,7 +1,7 @@
 @LoginArcheSalud @TobeAutomated @LoginMedico
 Feature:Login
 
-  @Loginexitoso @TobeAutomated @Roxana
+  @Loginexitoso @TobeAutomated @Ro
 
   Scenario: Usuario medico logueado exitosamente
 
@@ -10,7 +10,7 @@ Feature:Login
     When presiono boton de Iniciar sesion
     Then verifico que estoy en la homepage del medico
 
-  @Loginfallido @TobeAutomated @Roxana
+  @Loginfallido @TobeAutomated @Ro
   Scenario Outline: Usuario medico con ingreso fallido
 
     Given me encuentro en la pagina de ingreso medico de Arche Salud
@@ -25,7 +25,7 @@ Feature:Login
       | rsw0tbn56x@lnovic.com       | Estudio79@*   | Error en usuario o contraseña.                         |
 
 
-  @Loginfallido @TobeAutomated @Roxana
+  @Loginfallido @TobeAutomated @Ro
   Scenario Outline: Usuario medico con ingreso fallido por campos incompletos
 
     Given me encuentro en la pagina de ingreso medico de Arche Salud

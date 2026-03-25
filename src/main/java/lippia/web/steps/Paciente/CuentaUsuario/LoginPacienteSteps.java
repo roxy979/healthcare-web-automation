@@ -11,6 +11,7 @@ public class LoginPacienteSteps extends PageSteps {
     @Given("me encuentro en la pagina Arche Salud")
     public void meEncuentroEnLaPaginaArcheSalud() {
         LoginPacienteService.navegarWeb();
+
     }
     @And("^ingreso con el usuario (.*) y contraseña (.*)$")
     public void Login(String usuario, String password) {
