@@ -1,6 +1,7 @@
 package lippia.web.services.Paciente.CuentaUsuario;
 
 import com.crowdar.core.actions.ActionManager;
+import lippia.web.constants.Paciente.CuentaUsuario.LoginPacienteconstants;
 import lippia.web.constants.Paciente.CuentaUsuario.RegisterConstants;
 import org.openqa.selenium.WebElement;
 import org.testng.Assert;
@@ -17,6 +18,10 @@ public class RegisterService extends ActionManager{
     public static void clickBotonCrearCuenta() {
         waitPresence(RegisterConstants.BUTTON_CREATE_ACCOUNT_XPATH);
         click(RegisterConstants.BUTTON_CREATE_ACCOUNT_XPATH);
+    }
+    public static void clickBotonAcceder() {
+        waitPresence(LoginPacienteconstants.BUTTON_IMAG_XPATH);
+        click(LoginPacienteconstants.BUTTON_IMAG_XPATH);
     }
 
 

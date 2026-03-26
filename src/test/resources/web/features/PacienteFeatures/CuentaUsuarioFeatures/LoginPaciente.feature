@@ -13,7 +13,7 @@ Feature:Login
 
     Examples:
       | usuario                     | password      |
-      | contrerasrosana7@gmail.com  | rosana7@gmail |
+      | scontrerasrosana7@gmail.com  | rosana7@gmail |
       #| estudiosrocon@gmail.com     | Estudio79@*   |
 
   @Loginfallido @TobeAutomated @Ro

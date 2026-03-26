@@ -2,5 +2,5 @@
 Feature: Suscripcion usuario paciente
 
   Scenario: El usuario se suscribe exitosamente al programa
-
-    When
+    When el usuario visualiza la pagina de primera consulta
+    And el usuario hace click en el boton Paga con mercado pago
