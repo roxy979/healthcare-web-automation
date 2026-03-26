@@ -1,4 +1,4 @@
-@Registro
+@RegistroUsuariopaciente 
 Feature: Registro usuario
 
   Background:
