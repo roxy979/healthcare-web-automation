@@ -1,4 +1,4 @@
-@Cargadeanalisis @Mika
+@Carga_de_analisis @Mika
 
 Feature: Cargá estudios médicos
 

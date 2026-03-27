@@ -8,28 +8,23 @@ import io.cucumber.java.en.When;
 import lippia.web.services.Paciente.CuentaUsuario.LoginPacienteService;
 
 public class LoginPacienteSteps extends PageSteps {
-    @Given("me encuentro en la pagina Arche Salud")
+    @Given("el usuario se encuentra en la pagina Arche Salud")
     public void meEncuentroEnLaPaginaArcheSalud() {
         LoginPacienteService.navegarWeb();
-
     }
-    @And("^ingreso con el usuario (.*) y contraseña (.*)$")
+    @And("^el usuario ingresa con el usuario (.*) y contraseña (.*)$")
     public void Login(String usuario, String password) {
         LoginPacienteService.ingresarUsuarioyContraseña(usuario, password);
     }
-
-    @When("^presiono boton Iniciar sesion$")
+    @When("^el usuario presiona boton Iniciar sesion$")
     public void presionoBotonIniciarSesion() {
         LoginPacienteService.presionarBottonLogin();
     }
-
-
-    @Then("^visualizo mensaje (.*) de ingreso incorrecto$")
+    @Then("^el usuario visualiza mensaje (.*) de ingreso incorrecto$")
     public void mensajeError(String mensaje) {
-    LoginPacienteService.verificarMensajeError(mensaje);
+        LoginPacienteService.verificarMensajeError(mensaje);
     }
-
-    @Then("visualizo mensajes (.*) de validacion de campos")
+    @Then("^el usuario visualiza mensajes (.*) de validacion de campos$")
     public void visualizoMensajesMensajeDeValidacionDeCampos(String mensajeerror) {
         LoginPacienteService.mensajeErrorValidacion(mensajeerror);
     }

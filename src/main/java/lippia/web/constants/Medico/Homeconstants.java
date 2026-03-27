@@ -1,4 +1,4 @@
-package lippia.web.constants;
+package lippia.web.constants.Medico;
 
 public class Homeconstants{
     public static final String INICIO_PAGE_XPATH ="xpath://ion-label[normalize-space()='Inicio']";

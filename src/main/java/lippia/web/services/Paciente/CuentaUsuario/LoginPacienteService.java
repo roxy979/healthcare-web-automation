@@ -38,5 +38,4 @@ public class LoginPacienteService extends ActionManager {
                 "El mensaje de validacion no coincide. Esperado: " + mensajeerror +
                         " Encontrado: " + mensajeReal);
     }
-
 }

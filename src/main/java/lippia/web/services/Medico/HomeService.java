@@ -1,7 +1,7 @@
-package lippia.web.services;
+package lippia.web.services.Medico;
 
 import com.crowdar.core.actions.ActionManager;
-import lippia.web.constants.Homeconstants;
+import lippia.web.constants.Medico.Homeconstants;
 import org.testng.Assert;
 
 public class HomeService extends ActionManager {
@@ -13,5 +13,4 @@ public class HomeService extends ActionManager {
     public static void clickCargarEstudiosMedicos() {
         click(Homeconstants.BUTTON_ESTMEDICO_XPATH);
     }
-
 }

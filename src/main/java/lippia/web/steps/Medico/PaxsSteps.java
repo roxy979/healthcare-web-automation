@@ -7,19 +7,16 @@ import io.cucumber.java.en.When;
 import lippia.web.services.Medico.PaxsService;
 
 public class PaxsSteps extends PageSteps {
-    @Then("verifico que estoy en la homepage del medico")
+    @Then("el usuario verifica que esta en la homepage del medico")
     public void HomepageDoctor() {
         PaxsService.HomePageDoctor();
 }
-
-    @When("^ingreso con el nombre (.*) del paciente$")
+    @When("^el usuario ingresa con el nombre (.*) del paciente$")
     public void ingresoConElNombreNombreDelPaciente(String nombre) {
         PaxsService.buscarpaciente(nombre);
     }
-
-    @And("presiono boton")
+    @And("el usuario presiona boton")
     public void clickExpediente() {
         PaxsService.presionarBotonExpediente();
     }
-
 }

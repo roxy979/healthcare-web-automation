@@ -1,4 +1,4 @@
-@web @balance @registro @correo @claudia
+@web @balance @Registro @correo @claudia 
 Feature: Registro de cuenta con correo en Balance
   Como paciente nuevo
   Quiero crear una cuenta con mi correo electrónico

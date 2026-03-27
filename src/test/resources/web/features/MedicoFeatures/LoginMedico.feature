@@ -1,22 +1,23 @@
-@LoginArcheSalud @TobeAutomated @LoginMedico
+@LoginArcheSalud @Automated @LoginMedico
 Feature:Login
 
-  @Loginexitoso @TobeAutomated @Ro
+  Background:
+    Given el usuario se encuentra en la pagina de ingreso medico de Arche Salud
+
+  @Loginexitoso @Automated
 
   Scenario: Usuario medico logueado exitosamente
 
-    Given me encuentro en la pagina de ingreso medico de Arche Salud
-    And ingreso con credenciales de usuario rsw0tbn56x@lnovic.com y contraseña Crowdar*2026
-    When presiono boton de Iniciar sesion
-    Then verifico que estoy en la homepage del medico
+    And el usuario ingresa con credenciales de usuario rsw0tbn56x@lnovic.com y contraseña Crowdar*2026
+    When el usuario presiona boton de Iniciar sesion
+    Then el usuario verifica que esta en la homepage del medico
 
-  @Loginfallido @TobeAutomated @Ro
+  @Loginfallido @Automated
   Scenario Outline: Usuario medico con ingreso fallido
 
-    Given me encuentro en la pagina de ingreso medico de Arche Salud
-    And ingreso con credenciales de usuario <usuario> y contraseña <password>
-    When presiono boton de Iniciar sesion
-    Then visualizo mensaje <mensaje> de error de ingreso
+    And el usuario ingresa con credenciales de usuario <usuario> y contraseña <password>
+    When el usuario presiona boton de Iniciar sesion
+    Then el usuario visualiza mensaje <mensaje> de error de ingreso
 
 
     Examples:
@@ -25,12 +26,11 @@ Feature:Login
       | rsw0tbn56x@lnovic.com       | Estudio79@*   | Error en usuario o contraseña.                         |
 
 
-  @Loginfallido @TobeAutomated @Ro
+  @Loginfallido @Automated
   Scenario Outline: Usuario medico con ingreso fallido por campos incompletos
 
-    Given me encuentro en la pagina de ingreso medico de Arche Salud
-    When ingreso con credenciales de usuario <usuario> y contraseña <password>
-    Then visualizo mensajes <mensaje> de validacion
+    When el usuario ingresa con credenciales de usuario <usuario> y contraseña <password>
+    Then el usuario visualiza mensajes <mensaje> de validacion
 
     Examples:
       | usuario               | password      | mensaje                                                |
