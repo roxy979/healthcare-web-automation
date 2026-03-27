@@ -2,7 +2,7 @@
 Feature: User Register
 
   Background:
-    Given me encuentro en la pagina Arche Salud
+    Given el usuario se encuentra en la pagina Arche Salud
 
   @EliminarCuenta @Regresion @Automated @Tobias
   Scenario Outline: Borro una cuenta registrada
