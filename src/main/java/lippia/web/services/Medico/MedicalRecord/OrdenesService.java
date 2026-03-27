@@ -1,7 +1,7 @@
-package lippia.web.services.Medico.ordenes;
+package lippia.web.services.Medico.MedicalRecord;
 
 import com.crowdar.core.actions.ActionManager;
-import lippia.web.constants.Medico.ordenes.Ordenesconstants;
+import lippia.web.constants.Medico.MedicalRecord.Ordenesconstants;
 import org.testng.Assert;
 
 public class OrdenesService extends ActionManager {
@@ -14,6 +14,5 @@ public class OrdenesService extends ActionManager {
         waitPresence(Ordenesconstants.CARD_ORDEN_XPATH);
         String texto = getText(Ordenesconstants.CARD_ORDEN_XPATH);
         Assert.assertTrue(texto.contains("Diagnóstico"), "No existe este texto");
-
 }
     }

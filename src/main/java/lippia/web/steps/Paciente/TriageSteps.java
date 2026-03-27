@@ -37,7 +37,7 @@ public class TriageSteps extends PageSteps {
         TriageService.visualizarPregunta();
     }
 
-    @And("^selecciono la provincia (.*)$")
+   /* @And("^selecciono la provincia (.*)$")
     public void seleccionoLaProvinciaProvincia() {
         TriageService.
     }
@@ -55,7 +55,7 @@ public class TriageSteps extends PageSteps {
     @And("^selecciono la condicion (.*)$")
     public void seleccionoLaCondicionCondicion() {
         TriageService.
-    }
+    }*/
 
     @And("visualizo el la leyenda {string}")
     public void visualizoElLaLeyenda(String pLeyenda) {
