@@ -1,42 +1,42 @@
-@RegistroUsuariopaciente 
+@RegistroUsuariopaciente
 Feature: Registro usuario
 
   Background:
     Given el usuario se encuentra en la pagina Arche Salud
 
   @Registro @RegistroExitoso @Regression @Automated @Tobias
-  Scenario Outline: Registro usuario exitoso con mail
-    And hago click boton acceder
-    And hago click en el boton Registrarte
-    And seteo el campo email con <mail>
-    And seteo el campo contraseña con <pass>
-    When hago click en el boton Crear Cuenta
-    Then visualizo la home page
+  Scenario Outline: El usuario realiza un registro exitoso con mail
+    And el usuario hace click en el boton acceder
+    And el usuario hace click en el boton Registrarte
+    And el usuario setea el campo email con <mail>
+    And el usuario setea el campo contraseña con <pass>
+    When el usuario hace click en el boton Crear Cuenta
+    Then el usuario visualiza la home page
     Examples:
 
-      | mail                            | pass      |
-      | crowdarArche@gmail.com          | 12345678@ |
+      | mail                          | pass      |
+      | TestRegistroExitoso@gmail.com | 12345678@ |
 
   @Registro @RegistroFallido @Regression @Automated @Tobias
-  Scenario Outline: Registro usuario fallido con mail ya registrado
-    And hago click boton acceder
-    And hago click en el boton Registrarte
-    And seteo el campo email con <mail>
-    And seteo el campo contraseña con <pass>
-    When hago click en el boton Crear Cuenta
-    Then visualizo la leyenda <leyend>
+  Scenario Outline: El usuario realiza un registro fallido con mail ya registrado
+    And el usuario hace click en el boton acceder
+    And el usuario hace click en el boton Registrarte
+    And el usuario setea el campo email con <mail>
+    And el usuario setea el campo contraseña con <pass>
+    When el usuario hace click en el boton Crear Cuenta
+    Then el usuario visualiza la leyenda <leyend>
     Examples:
 
       | mail                   | pass      | leyend                                                      |
       | archeTesting@gmail.com | 01234567@ | Este email ya está registrado, intenta con inicio de sesión |
 
   @Registro @RegistrosFallidos @Regression @Automated @Tobias
-  Scenario Outline: Registro de usuario fallido por campos incompletos
-    And hago click boton acceder
-    And hago click en el boton Registrarte
-    And seteo el campo email con <mail>
-    And seteo el campo contraseña con <pass>
-    Then visualizo la leyenda <leyend>
+  Scenario Outline: El usuario realiza registro fallido por campos incompletos
+    And el usuario hace click en el boton acceder
+    When el usuario hace click en el boton Registrarte
+    And el usuario setea el campo email con <mail>
+    And el usuario setea el campo contraseña con <pass>
+    Then el usuario visualiza la leyenda <leyend>
     Examples:
       | mail                   | pass      | leyend                                                 |
       | 3                      | 01234567@ | Email invalido                                         |

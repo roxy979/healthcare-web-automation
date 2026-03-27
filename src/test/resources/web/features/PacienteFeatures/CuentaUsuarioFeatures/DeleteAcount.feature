@@ -3,37 +3,40 @@ Feature: User Register
 
   Background:
     Given el usuario se encuentra en la pagina Arche Salud
+    And el usuario hace click en el boton acceder
+    And el usuario hace click en el boton Registrarte
 
   @EliminarCuenta @Regresion @Automated @Tobias
-  Scenario Outline: Borro una cuenta registrada
-    And hago click boton acceder
-    And hago click en el boton Registrarte
-    And seteo el campo email con <mail>
-    And seteo el campo contraseña con <pass>
-    And hago click en el boton Crear Cuenta
-    And visualizo la home page
-    And hago click en el boton Perfil
-    And hago click en el boton eliminar mi cuenta
-    When hago click en el boton Si, eliminar
-    Then visualizo la pagina de Arche salud
+  Scenario Outline: El usuario elimina una cuenta registrada
+    And el usuario setea el campo email con <mail>
+    And el usuario setea el campo contraseña con <pass>
+    And el usuario hace click en el boton Crear Cuenta
+    And el usuario visualiza la home page
+    And el usuario hace click en el boton Perfil
+    And el usuario hace click en el boton eliminar mi cuenta
+    When el usuario hace click en el boton Si, eliminar
+    Then el usuario visualiza la pagina de Arche salud
     Examples:
 
-      | mail                        | pass      |
-      | tobias_fabi30@hotmail.com   | 12345678@ |
+      | mail                           | pass      |
+      | EliminacionExitosa@hotmail.com | 12345678@ |
 
   @EliminarCuenta @CancelarBorrarCuenta @Regresion @Automated @Tobias
-  Scenario Outline: Borro una cuenta registrada
-    And hago click boton acceder
-    And hago click en el boton Registrarte
-    And seteo el campo email con <mail>
-    And seteo el campo contraseña con <pass>
-    And hago click en el boton Crear Cuenta
-    And visualizo la home page
-    And hago click en el boton Perfil
-    And hago click en el boton eliminar mi cuenta
-    When hago click en el boton cancelar
-    Then visualizo la pagina de Perfil
+  Scenario Outline: El usuario crea un usuario y cancela su eliminacion
+
+    And el usuario setea el campo email con <mail>
+    And el usuario setea el campo contraseña con <pass>
+    And el usuario hace click en el boton Crear Cuenta
+    And el usuario visualiza la home page
+    And el usuario hace click en el boton Perfil
+    And el usuario hace click en el boton eliminar mi cuenta
+    When el usuario hace click en el boton cancelar
+    Then el usuario visualiza la pagina de Perfil
+
+
+
+
     Examples:
 
-      | mail                        | pass      |
-      | tobias_fabi30@hotmail.com   | 12345678@ |
+      | mail                             | pass      |
+      | EliminacionCancelada@hotmail.com | 12345678@ |

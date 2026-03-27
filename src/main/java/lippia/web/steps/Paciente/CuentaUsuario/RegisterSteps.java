@@ -14,40 +14,41 @@ public class RegisterSteps extends PageSteps {
        RegisterService.clickBotonPageLogin();
     }
 
-    @And("^seteo el campo email con (.*)$")
-    public void seteoElCampoEmailConMail(String mail) {
+
+    @And("el usuario hace click en el boton acceder")
+    public void elUsuarioHaceHagoClickEnElBotonAcceder() {
+        RegisterService.clickBotonAcceder();
+    }
+
+    @And("el usuario hace click en el boton Registrarte")
+    public void elUsuarioHaceClickEnElBotonRegistrarte() {
+        RegisterService.clickBotonRegistrar();
+    }
+
+    @And("^el usuario setea el campo email con (.*)$")
+    public void elUsuarioSeteaElCampoEmailConMail(String mail) {
         RegisterService.setCampoMail(mail);
     }
 
 
-    @When("hago click en el boton Crear Cuenta")
-    public void hagoClickEnElBotonCrearCuenta() {
-       RegisterService.clickBotonCrearCuenta();
-    }
-
-    @And("hago click en el boton Registrarte")
-    public void hagoClickEnElBotonRegistrarte() {
-       RegisterService.clickBotonRegistrar();
-    }
-    @And("^seteo el campo contraseña con (.*)$")
-    public void seteoElCampoContraseñaConPass(String pass) {
+    @And("^el usuario setea el campo contraseña con (.*)$")
+    public void elUsuarioSeteaElCampoContraseñaConPass(String pass) {
         RegisterService.setCampoPass(pass);
     }
 
+    @When("el usuario hace click en el boton Crear Cuenta")
+    public void elUsuarioHaceClickEnElBotonCrearCuenta() {
+        RegisterService.clickBotonCrearCuenta();
+    }
 
-    @Then("^visualizo la leyenda (.*)$")
-    public void visualizoLaLeyenda(String pLeyenda) {
+    @Then("el usuario visualiza la home page")
+    public void elUsuarioVisualizaLaHomePage() {
+        RegisterService.visualizarHomePage();
+    }
+
+    @Then("^el usuario visualiza la leyenda (.*)$")
+    public void elUsuarioVisualizaLaLeyendaLeyend(String pLeyenda) {
         RegisterService.verificarLeyenda(pLeyenda);
-    }
-
-    @Then("visualizo la home page")
-    public void visualizoLaHomePage() {
-       RegisterService.visualizarHomePage();
-    }
-
-    @And("hago click boton acceder")
-    public void hagoClickBotonAcceder() {
-       RegisterService.clickBotonAcceder();
     }
 }
 
