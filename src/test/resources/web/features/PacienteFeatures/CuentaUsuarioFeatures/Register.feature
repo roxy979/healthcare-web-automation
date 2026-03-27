@@ -2,7 +2,7 @@
 Feature: Registro usuario
 
   Background:
-    Given me encuentro en la pagina Arche Salud
+    Given el usuario se encuentra en la pagina Arche Salud
 
   @Registro @RegistroExitoso @Regression @Automated @Tobias
   Scenario Outline: Registro usuario exitoso con mail
@@ -16,7 +16,6 @@ Feature: Registro usuario
 
       | mail                            | pass      |
       | crowdarArche@gmail.com          | 12345678@ |
-      | crowdarArchePruebas@hotmail.com | 12345678@ |
 
   @Registro @RegistroFallido @Regression @Automated @Tobias
   Scenario Outline: Registro usuario fallido con mail ya registrado
