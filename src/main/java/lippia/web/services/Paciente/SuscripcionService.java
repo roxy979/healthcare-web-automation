@@ -1,7 +1,6 @@
 package lippia.web.services.Paciente;
 
 import com.crowdar.core.actions.ActionManager;
-import lippia.web.constants.Paciente.CuentaUsuario.RegisterConstants;
 import lippia.web.constants.Paciente.SuscripcionConstants;
 import org.openqa.selenium.WebElement;
 import org.testng.Assert;

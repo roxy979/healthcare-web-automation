@@ -1,4 +1,4 @@
-@Pacientes @Automated
+@Pacientes
 Feature:Pacientes
 
  Background:
@@ -7,7 +7,15 @@ Feature:Pacientes
   And el usuario presiona boton de Iniciar sesion
   And el usuario verifica que esta en la homepage del medico
 
- Scenario: Buscar Paciente
-  When el usuario ingresa con el nombre Milagros Domato del paciente
+  @BusquedaPaciente @Automated
+  Scenario: Buscar Paciente existente
+
+  When el usuario ingresa con el nombre Sara Key del paciente
   And el usuario presiona boton
   Then el usuario visualiza pagina de Expediente del paciente
+
+ @BusquedaPacienteInexistente @Automated
+ Scenario: Buscar Paciente no existente
+
+  When el usuario ingresa con el nombre Sonia Castro del paciente
+  Then el usuario visualiza que no existe el paciente ingresado

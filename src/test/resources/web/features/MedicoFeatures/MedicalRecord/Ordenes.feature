@@ -7,11 +7,11 @@ Feature:Expedientes Clinicos
     And el usuario ingresa con credenciales de usuario rsw0tbn56x@lnovic.com y contraseña Crowdar*2026
     And el usuario presiona boton de Iniciar sesion
     And el usuario verifica que esta en la homepage del medico
-    And el usuario ingresa con el nombre Milagros Domato del paciente
+    And el usuario ingresa con el nombre Sara Key del paciente
     And el usuario presiona boton
     And el usuario visualiza pagina de Expediente del paciente
 
-  @Ordenesvacias  @Automated
+  @Ordenesvacias  @Automated @Ejecuciones @Ro
 
   Scenario: Validar que no existen recetas asignadas
 

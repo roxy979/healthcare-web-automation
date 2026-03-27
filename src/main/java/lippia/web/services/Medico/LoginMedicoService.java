@@ -9,7 +9,6 @@ import static com.crowdar.core.actions.WebActionManager.navigateTo;
 
 public class LoginMedicoService extends ActionManager {
     public static void navegarWeb2(){
-
         navigateTo(PropertyManager.getProperty("web.base.url2"));
     }
     public static void ingresocredencialesMedico(String usuario,String password){
@@ -21,21 +20,15 @@ public class LoginMedicoService extends ActionManager {
     }
 
     public static void mensajeErrormedico(String mensajeerror){
-
         waitPresence(LoginMedicoconstants.TOAST_ERROR);
-
         String mensajeReal = getText(LoginMedicoconstants.TOAST_ERROR);
-
         Assert.assertTrue(mensajeReal.contains(mensajeerror),
                 "El mensaje esperado no coincide. Esperado: " + mensajeerror +
                         " Encontrado: " + mensajeReal);
     }
     public static void mensajeErrorValidacion(String mensajeerror){
-
         waitPresence(LoginMedicoconstants.ERROR_VALIDACION_XPATH);
-
         String mensajeReal = getText(LoginMedicoconstants.ERROR_VALIDACION_XPATH);
-
         Assert.assertTrue(mensajeReal.contains(mensajeerror),
                 "El mensaje de validacion no coincide. Esperado: " + mensajeerror +
                         " Encontrado: " + mensajeReal);

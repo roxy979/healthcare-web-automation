@@ -50,9 +50,11 @@ public class ResumenService extends ActionManager {
    public static void ingresarDni(String numero){
         setInput(Resumenconstants.INPUT_DNI_XPATH,numero);
     }
+
     public static void ingresarFechaNac(String fecha){
         setInput(Resumenconstants.INPUT_FECHANAC_XPATH,fecha);
     }
+
     public static void seleccionarEstadoCivil(String estado){
         estado = estado.trim();
         waitPresence(Resumenconstants.SELECT_ESTCIVIL_XPATH);
@@ -74,15 +76,19 @@ public class ResumenService extends ActionManager {
     public static void ingresarCiudad(String ciudad){
         setInput(Resumenconstants.INPUT_CITY_XPATH,ciudad);
     }
+
     public static void ingresarDireccion(String direccion){
         setInput(Resumenconstants.INPUT_ADDRESS_XPATH,direccion);
     }
+
     public static void ingresarcp(String cp){
         setInput(Resumenconstants.INPUT_POSTAL_CODE_XPATH,cp);
     }
+
     public static void clickBotonEnviar(){
         click(Resumenconstants.BUTTON_INFOPERS_ENVIAR_XPATH);
     }
+
     public static void informacionPersonalRegistrada(){
         waitPresence(Resumenconstants.TOAST_SUCCESS_XPATH);
         String mensajeReal = getText(Resumenconstants.TOAST_SUCCESS_XPATH);
@@ -92,9 +98,11 @@ public class ResumenService extends ActionManager {
     public static void clickBotonCancelar() {
         click(Resumenconstants.BUTTON_INFOPERS_CANCELAR_XPATH);
     }
+
     public static void DatosNoRegistrados() {
         Assert.assertFalse(isPresent(Resumenconstants.TOAST_SUCCESS_XPATH));
     }
+
     public static void seccionDatosAntropométricos(){
         waitPresence(Resumenconstants.TITLE_SECC_DATOS_XPATH);
         Assert.assertTrue(getText(Resumenconstants.TITLE_SECC_DATOS_XPATH).contains
@@ -108,9 +116,11 @@ public class ResumenService extends ActionManager {
     public static void ingresarPeso(String peso){
         setInput(Resumenconstants.INPUT_PESO_XPATH,peso);
     }
+
     public static void ingresarAltura(String ciudad){
         setInput(Resumenconstants.INPUT_ALTURA_XPATH,ciudad);
     }
+
     public static void clickBotonEnviarModal(){
         waitPresence(Resumenconstants.BUTTON_DATOS_SEND_XPATH);
         clickConJS(Resumenconstants.BUTTON_DATOS_SEND_XPATH);
@@ -124,12 +134,15 @@ public class ResumenService extends ActionManager {
     public static void clickBotonCancelarModal() {
         click(Resumenconstants.BUTTON_DATOS_CANCELAR_XPATH);
     }
+
     public static void DatosNoIngresados() {
         Assert.assertFalse(isPresent(Resumenconstants.TOAST_IA_SUCCESS_XPATH));
     }
+
     public static void clickPlanFarmacologico() {
         click(Resumenconstants.BUTTON_PLANFARMAC_XPATH);
     }
+
     public static void clickOrdenes() {
         click(Resumenconstants.BUTTON_ORDENES_XPATH);
     }

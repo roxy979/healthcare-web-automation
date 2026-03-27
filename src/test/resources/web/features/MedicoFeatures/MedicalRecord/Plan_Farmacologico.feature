@@ -11,7 +11,7 @@ Feature:Expedientes Clinicos
     And el usuario presiona boton
     And el usuario visualiza pagina de Expediente del paciente
 
-  @RevisarTriageAceptado @Ejecuciones
+  @RevisarTriageAceptado
 
   Scenario: Asignar Plan Farmacologico
 

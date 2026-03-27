@@ -19,4 +19,9 @@ public class PaxsSteps extends PageSteps {
     public void clickExpediente() {
         PaxsService.presionarBotonExpediente();
     }
+
+    @Then("el usuario visualiza que no existe el paciente ingresado")
+    public void PacienteInexistente() {
+        PaxsService.pacienteInexistente();
+    }
 }

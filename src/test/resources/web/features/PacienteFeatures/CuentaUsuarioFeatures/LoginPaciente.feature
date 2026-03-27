@@ -1,10 +1,10 @@
-@LoginArcheSalud @Automated  @LoginPaciente
+@LoginArcheSalud @Automated  @Login_paciente
 Feature:Login
 
   Background:
     Given el usuario se encuentra en la pagina Arche Salud
 
-  @Loginexitoso @Automated
+  @Login_exitoso @Automated
   Scenario Outline: Usuario logueado exitosamente
 
     And  el usuario ingresa con el usuario <usuario> y contraseña <password>
@@ -14,9 +14,9 @@ Feature:Login
     Examples:
       | usuario                     | password      |
       | contrerasrosana7@gmail.com  | rosana7@gmail |
-      | sarakey@gmail.com           | pruebaarche@   |
+      | sarakey@gmail.com           | pruebaarche@  |
 
-  @Loginfallido @Automated
+  @Login_fallido @Automated
   Scenario Outline: Usuario con ingreso fallido
 
     And el usuario ingresa con el usuario <usuario> y contraseña <password>
@@ -28,7 +28,7 @@ Feature:Login
       | contrerasrosana7@gmail.com  | ro4444@gmail  | Email o la contraseña incorrectos |
       | sarakey@gmail.com           | Estudio79@*   | Email o la contraseña incorrectos |
 
-  @Loginfallido @Automated
+  @Login_fallido @Automated @Validar_campos
   Scenario Outline: Usuario medico con ingreso fallido por campos incompletos
 
     When el usuario ingresa con el usuario <usuario> y contraseña <password>

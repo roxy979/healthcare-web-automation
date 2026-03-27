@@ -4,13 +4,10 @@ import com.crowdar.core.PropertyManager;
 import com.crowdar.core.actions.ActionManager;
 import lippia.web.constants.Paciente.CuentaUsuario.LoginPacienteconstants;
 import org.testng.Assert;
-
-
 import static com.crowdar.core.actions.WebActionManager.navigateTo;
 
 public class LoginPacienteService extends ActionManager {
     public static void navegarWeb(){
-
         navigateTo(PropertyManager.getProperty("web.base.url"));
     }
 
@@ -31,9 +28,7 @@ public class LoginPacienteService extends ActionManager {
     public static void mensajeErrorValidacion(String mensajeerror){
 
         waitPresence(LoginPacienteconstants.ERROR_VALIDACION_XPATH);
-
         String mensajeReal = getText(LoginPacienteconstants.ERROR_VALIDACION_XPATH);
-
         Assert.assertTrue(mensajeReal.contains(mensajeerror),
                 "El mensaje de validacion no coincide. Esperado: " + mensajeerror +
                         " Encontrado: " + mensajeReal);

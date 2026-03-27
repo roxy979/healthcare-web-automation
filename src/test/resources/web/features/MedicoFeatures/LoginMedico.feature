@@ -4,7 +4,7 @@ Feature:Login
   Background:
     Given el usuario se encuentra en la pagina de ingreso medico de Arche Salud
 
-  @Loginexitoso @Automated
+  @Loginexitoso @Automated @Ejecuciones @Ro
 
   Scenario: Usuario medico logueado exitosamente
 
@@ -12,7 +12,7 @@ Feature:Login
     When el usuario presiona boton de Iniciar sesion
     Then el usuario verifica que esta en la homepage del medico
 
-  @Loginfallido @Automated
+  @Loginfallido @Automated @Ejecuciones @Ro
   Scenario Outline: Usuario medico con ingreso fallido
 
     And el usuario ingresa con credenciales de usuario <usuario> y contraseña <password>
@@ -26,7 +26,7 @@ Feature:Login
       | rsw0tbn56x@lnovic.com       | Estudio79@*   | Error en usuario o contraseña.                         |
 
 
-  @Loginfallido @Automated
+  @Loginfallido @Automated @Ejecuciones @Ro
   Scenario Outline: Usuario medico con ingreso fallido por campos incompletos
 
     When el usuario ingresa con credenciales de usuario <usuario> y contraseña <password>

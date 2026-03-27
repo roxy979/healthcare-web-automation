@@ -7,11 +7,11 @@ Feature:Expedientes Clinicos
   And el usuario ingresa con credenciales de usuario rsw0tbn56x@lnovic.com y contraseña Crowdar*2026
   And el usuario presiona boton de Iniciar sesion
   And el usuario verifica que esta en la homepage del medico
-  And el usuario ingresa con el nombre Carmen Bal del paciente
+  And el usuario ingresa con el nombre Susana Gimenez del paciente
   And el usuario presiona boton
   And el usuario visualiza pagina de Expediente del paciente
 
- @CancelarRegistro @TobeAutomated
+ @CancelarRegistro @TobeAutomated @Ro
  Scenario: Completar y cancelar el registro de informacion personal del paciente
 
   When el usuario se encuentra en la seccion Informacion personal
@@ -31,7 +31,7 @@ Feature:Expedientes Clinicos
   Then el usuario visualiza el formulario sin cambios
 
 
- @RegistrarDatos @TobeAutomated
+ @RegistrarDatos @TobeAutomated @Ro
  Scenario: Completar y registrar informacion personal del paciente
 
   When el usuario se encuentra en la seccion Informacion personal
@@ -50,7 +50,7 @@ Feature:Expedientes Clinicos
   And el usuario presiona boton Enviar
   Then el usuario visualiza informacion registrada
 
- @CancelarRegistroDatosAntr @ToBeAutomated
+ @CancelarRegistroDatosAntr @ToBeAutomated @Ro
  Scenario: Completar y cancelar registro de datos antropométricos
 
   When el usuario se encuentra en la seccion Datos Antropométricos
@@ -61,7 +61,7 @@ Feature:Expedientes Clinicos
   Then el usuario visualiza que no registraron datos
 
 
- @RegistrarDatosAntr  @ToBeAutomated
+ @RegistrarDatosAntr  @ToBeAutomated @Ro
  Scenario: Completar y registrar datos antropométricos
 
   When el usuario se encuentra en la seccion Datos Antropométricos

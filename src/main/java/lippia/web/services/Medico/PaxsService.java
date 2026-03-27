@@ -1,6 +1,7 @@
 package lippia.web.services.Medico;
 
 import com.crowdar.core.actions.ActionManager;
+import lippia.web.constants.Medico.MedicalRecord.Resumenconstants;
 import lippia.web.constants.Medico.Paxsconstants;
 import org.testng.Assert;
 
@@ -14,9 +15,14 @@ public class PaxsService extends ActionManager {
         waitPresence(Paxsconstants.TITLE_PAGE_MEDICO_XPATH);
         waitPresence(Paxsconstants.INPUT_PACIENTE_XPATH);
         setInput(Paxsconstants.INPUT_PACIENTE_XPATH,nombre);
-
     }
     public static void presionarBotonExpediente(){
         click(Paxsconstants.BUTTON_EXPEDIENTE_XPATH);
+    }
+    public static void pacienteInexistente() {
+        Assert.assertTrue(
+                getElements(Paxsconstants.FILA_PACIENTE_XPATH).isEmpty(),
+                "Se encontraron pacientes cuando la búsqueda debería estar vacía"
+        );
     }
 }

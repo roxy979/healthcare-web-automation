@@ -8,10 +8,10 @@ import lippia.web.services.Paciente.TriageService;
 public class TriageSteps extends PageSteps {
 
 
-    @And("hago click en el boton Triage")
+    /*@And("hago click en el boton Triage")
     public void hagoClickEnElBotonTriage() {
         TriageService.clickBotonEmpezar();
-    }
+    }*/
 
 
 

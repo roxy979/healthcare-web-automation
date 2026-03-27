@@ -11,6 +11,6 @@ public class HomeService extends ActionManager {
        Assert.assertTrue(texto.contains("Inicio"), "No se encontro pagina Home");
 }
     public static void clickCargarEstudiosMedicos() {
-        click(Homeconstants.BUTTON_ESTMEDICO_XPATH);
+       click(Homeconstants.BUTTON_ESTMEDICO_XPATH);
     }
 }
