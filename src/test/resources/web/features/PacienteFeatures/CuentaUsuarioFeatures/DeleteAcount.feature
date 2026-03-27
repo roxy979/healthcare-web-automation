@@ -21,7 +21,7 @@ Feature: User Register
       | mail                           | pass      |
       | EliminacionExitosa@hotmail.com | 12345678@ |
 
-  @EliminarCuenta @CancelarBorrarCuenta @Regresion @Automated @Tobias
+   @CancelarBorrarCuenta @Regresion @Automated @Tobias
   Scenario Outline: El usuario crea un usuario y cancela su eliminacion
 
     And el usuario setea el campo email con <mail>
