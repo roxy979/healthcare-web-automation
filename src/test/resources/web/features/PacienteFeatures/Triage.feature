@@ -5,7 +5,7 @@ Feature: Triage
     Given me encuentro en la pagina Arche Salud
     And hago click en el boton Registrarte
     And seteo el campo email con <ArcheSaludTest@gmail.com>
-    And seteo el campo password con <12345678@>
+    And seteo el campo contraseña con <12345678@>
     And hago click en el boton Crear Cuenta
     And visualizo la home page
 

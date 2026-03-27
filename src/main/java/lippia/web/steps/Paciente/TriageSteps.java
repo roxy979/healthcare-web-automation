@@ -1,10 +1,8 @@
 package lippia.web.steps.Paciente;
 
 import com.crowdar.core.PageSteps;
-import cucumber.api.PendingException;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.When;
-import lippia.web.services.Paciente.CuentaUsuario.DeleteAcountService;
 import lippia.web.services.Paciente.TriageService;
 
 public class TriageSteps extends PageSteps {
@@ -37,9 +35,9 @@ public class TriageSteps extends PageSteps {
         TriageService.visualizarPregunta();
     }
 
-   /* @And("^selecciono la provincia (.*)$")
+    @And("^selecciono la provincia (.*)$")
     public void seleccionoLaProvinciaProvincia() {
-        TriageService.
+
     }
 
     @And("hago click en el boton siguiente")
@@ -49,13 +47,13 @@ public class TriageSteps extends PageSteps {
 
     @And("^selecciono el sexo (.*)$")
     public void seleccionoElSexoSexo() {
-        TriageService.
+
     }
 
     @And("^selecciono la condicion (.*)$")
     public void seleccionoLaCondicionCondicion() {
-        TriageService.
-    }*/
+
+    }
 
     @And("visualizo el la leyenda {string}")
     public void visualizoElLaLeyenda(String pLeyenda) {

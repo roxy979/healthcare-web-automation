@@ -1,6 +1,7 @@
 package lippia.web.steps.Paciente.CuentaUsuario;
 
 import com.crowdar.core.PageSteps;
+import cucumber.api.PendingException;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
@@ -18,10 +19,6 @@ public class RegisterSteps extends PageSteps {
         RegisterService.setCampoMail(mail);
     }
 
-    @And("^seteo el campo password con (.*)$")
-    public void seteoElCampoPasswordConPass(String pass) {
-       RegisterService.setCampoPass(pass);
-    }
 
     @When("hago click en el boton Crear Cuenta")
     public void hagoClickEnElBotonCrearCuenta() {
@@ -32,7 +29,10 @@ public class RegisterSteps extends PageSteps {
     public void hagoClickEnElBotonRegistrarte() {
        RegisterService.clickBotonRegistrar();
     }
-
+    @And("^seteo el campo contraseña con (.*)$")
+    public void seteoElCampoContraseñaConPass(String pass) {
+        RegisterService.setCampoPass(pass);
+    }
 
 
     @Then("^visualizo la leyenda (.*)$")
@@ -45,5 +45,11 @@ public class RegisterSteps extends PageSteps {
        RegisterService.visualizarHomePage();
     }
 
-
+    @And("hago click boton acceder")
+    public void hagoClickBotonAcceder() {
+       RegisterService.clickBotonAcceder();
+    }
 }
+
+
+
