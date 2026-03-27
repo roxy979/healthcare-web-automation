@@ -1,4 +1,4 @@
-@LoginArcheSalud @Automated  @LoginPaciente
+@LoginArcheSalud @Automated  @Login_paciente
 Feature:Login
 
   Background:
