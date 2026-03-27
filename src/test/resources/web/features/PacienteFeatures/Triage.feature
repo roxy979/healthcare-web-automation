@@ -3,18 +3,20 @@ Feature: Triage
 
   Background:
     Given me encuentro en la pagina Arche Salud
+    And hago click boton acceder
     And hago click en el boton Registrarte
-    And seteo el campo email con <ArcheSaludTest@gmail.com>
-    And seteo el campo contraseña con <12345678@>
+    And seteo el campo email con ArcheSaludTest@gmail.com
+    And seteo el campo contraseña con 12345678@
     And hago click en el boton Crear Cuenta
     And visualizo la home page
 
-  @TriageCompletoUsuario @toBeAutomated @Tobias
+  @TriageExitoso @toBeAutomated @Tobias
   Scenario Outline: Completo el triage exitosamente
     And hago click en el boton Triage
+    And hago click en el boton continuar
     And seteo el campo altura con <altura>
     And seteo el campo peso con <peso>
-    And hago click en el boton continuar
+    And hago click en el boton continuarr
     And visualizo la pregunta "¿En que provincia vivis?"
     And selecciono la provincia <provincia>
     And hago click en el boton siguiente

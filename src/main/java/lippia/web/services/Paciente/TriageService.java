@@ -1,15 +1,23 @@
 package lippia.web.services.Paciente;
 
 import com.crowdar.core.actions.ActionManager;
-import lippia.web.constants.Paciente.CuentaUsuario.RegisterConstants;
 import lippia.web.constants.Paciente.TriageConstants;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
+
+import java.time.Duration;
 
 public class TriageService extends ActionManager {
     public static void clickBotonContinuar(){
         waitClickable(TriageConstants.BOTON_CONTINUAR_TRIAGE);
         click(TriageConstants.BOTON_CONTINUAR_TRIAGE);
+    }
+    public static void clickBotonContinuarr(){
+        waitClickable(TriageConstants.BOTON_CONTINUAR2_TRIAGE);
+        click(TriageConstants.BOTON_CONTINUAR2_TRIAGE);
     }
     public static void clickBotonSiguiente(){
         waitClickable(TriageConstants.BOTON_SIGUIENTE_TRIAGE);
@@ -47,8 +55,15 @@ public class TriageService extends ActionManager {
                 "El mensaje no es el esperado"
         );
     }
-    public static void visualizarPregunta(){
+    public static void verifPreguntas(){
 
     }
+    public static void seleccionarProvincia(String provincia) {
+        String xpath = String.format(TriageConstants.OPCION_PROVINCIA, provincia);
+
+
+        click(xpath);
+    }
+
 
 }

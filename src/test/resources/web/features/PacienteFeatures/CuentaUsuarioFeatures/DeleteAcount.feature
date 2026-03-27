@@ -1,4 +1,4 @@
-@EliminarCuenta
+@EliminarCuenta @Eliminar_cuenta_paciente
 Feature: User Register
 
   Background:

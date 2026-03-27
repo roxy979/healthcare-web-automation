@@ -1,6 +1,7 @@
 Feature: Onboarding de Balance
 
-  @Onboarding @Exploratorio @regression @claudia
+  @Onboarding @Exploratorio @regression @claudia 
+  
   Scenario: Visualizar correctamente la página de onboarding
     Given que el usuario accede a la página de onboarding en el entorno de staging
     When la página termina de cargar

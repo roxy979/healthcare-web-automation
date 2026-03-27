@@ -1,4 +1,4 @@
-@web @balance @login @correo @claudia
+@web @balance @Login_paciente @correo @claudia
 
 Feature: Inicio de sesión con correo en Balance
   Como paciente registrado

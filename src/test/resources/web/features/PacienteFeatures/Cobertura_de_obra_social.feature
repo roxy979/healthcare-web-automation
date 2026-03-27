@@ -1,4 +1,5 @@
-@Coverage @Regression @Mika @Cobertura
+@Coverage @Regression @Mika @Cobertura_obra_social
+
 
 Feature:Cobertura obra social 
  
