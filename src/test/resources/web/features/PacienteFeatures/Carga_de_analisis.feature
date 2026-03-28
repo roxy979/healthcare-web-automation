@@ -66,3 +66,11 @@ Background:
    Then el sistema debería rechazar el archivo por superar los 90 días de vigencia 
    And se muestra el mensaje de error "El estudio supera los 90 días de vigencia"
   
+   @Regression @HappyPath @IA @Fecha   
+    Scenario: Detección exitosa de fecha del análisis
+     When el usuario selecciona un archivo de análisis con una fecha visible
+     And el sistema procesa el archivo mediante IA
+     Then el sistema detecta automáticamente la fecha del análisis
+     And la fecha detectada se muestra en el campo correspondiente
+     And la fecha coincide con la del documento
+  
