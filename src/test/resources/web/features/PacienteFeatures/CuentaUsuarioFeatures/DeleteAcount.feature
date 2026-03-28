@@ -1,13 +1,14 @@
-@EliminarCuenta @Eliminar_cuenta_paciente
+@EliminarCuenta
 Feature: User Register
 
   Background:
     Given el usuario se encuentra en la pagina Arche Salud
+
+
+  @Eliminar_cuenta_paciente @Regression @Automated @Tobias
+  Scenario Outline: El usuario elimina una cuenta registrada
     And el usuario hace click en el boton acceder
     And el usuario hace click en el boton Registrarte
-
-  @EliminarCuenta @Regresion @Automated @Tobias
-  Scenario Outline: El usuario elimina una cuenta registrada
     And el usuario setea el campo email con <mail>
     And el usuario setea el campo contraseña con <pass>
     And el usuario hace click en el boton Crear Cuenta
@@ -18,15 +19,13 @@ Feature: User Register
     Then el usuario visualiza la pagina de Arche salud
     Examples:
 
-      | mail                           | pass      |
-      | EliminacionExitosa@hotmail.com | 12345678@ |
+      | mail                                 | pass      |
+      | EliminacionCuentaExitosa@hotmail.com | 12345678@ |
 
-   @CancelarBorrarCuenta @Regresion @Automated @Tobias
-  Scenario Outline: El usuario crea un usuario y cancela su eliminacion
-
-    And el usuario setea el campo email con <mail>
-    And el usuario setea el campo contraseña con <pass>
-    And el usuario hace click en el boton Crear Cuenta
+  @Eliminacion_Cancelar @Regression @Automated @Tobias
+  Scenario Outline: El usuario ingresa a eliminar usuario y cancela su eliminacion
+    And  el usuario ingresa con el usuario <mail> y contraseña <pass>
+    And el usuario presiona boton Iniciar sesion
     And el usuario visualiza la home page
     And el usuario hace click en el boton Perfil
     And el usuario hace click en el boton eliminar mi cuenta
@@ -38,5 +37,5 @@ Feature: User Register
 
     Examples:
 
-      | mail                             | pass      |
-      | EliminacionCancelada@hotmail.com | 12345678@ |
+      | mail                     | pass      |
+      | ArcheSaludTest@gmail.com | 12345678@ |

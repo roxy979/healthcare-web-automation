@@ -4,7 +4,7 @@ Feature: Registro usuario
   Background:
     Given el usuario se encuentra en la pagina Arche Salud
 
-  @Registro @RegistroExitoso @Regression @Automated @Tobias
+  @Registrar @RegistroExitoso @Regression @Automated @Tobias
   Scenario Outline: El usuario realiza un registro exitoso con mail
     And el usuario hace click en el boton acceder
     And el usuario hace click en el boton Registrarte
@@ -14,10 +14,10 @@ Feature: Registro usuario
     Then el usuario visualiza la home page
     Examples:
 
-      | mail                          | pass      |
-      | TestRegistroExitoso@gmail.com | 12345678@ |
+      | mail                      | pass      |
+      | RegistroExitoso@gmail.com | 12345678@ |
 
-  @Registro @RegistroFallido @Regression @Automated @Tobias
+  @Registrar @Registrar_Fallido @Regression @Automated @Tobias
   Scenario Outline: El usuario realiza un registro fallido con mail ya registrado
     And el usuario hace click en el boton acceder
     And el usuario hace click en el boton Registrarte
@@ -27,10 +27,10 @@ Feature: Registro usuario
     Then el usuario visualiza la leyenda <leyend>
     Examples:
 
-      | mail                   | pass      | leyend                                                      |
-      | archeTesting@gmail.com | 01234567@ | Este email ya está registrado, intenta con inicio de sesión |
+      | mail                     | pass      | leyend                                                      |
+      | ArcheSaludTest@gmail.com | 01234567@ | Este email ya está registrado, intenta con inicio de sesión |
 
-  @Registro @RegistrosFallidos @Regression @Automated @Tobias
+  @Registrar  @Registrar_Fallido @Regression @Automated @Tobias
   Scenario Outline: El usuario realiza registro fallido por campos incompletos
     And el usuario hace click en el boton acceder
     When el usuario hace click en el boton Registrarte

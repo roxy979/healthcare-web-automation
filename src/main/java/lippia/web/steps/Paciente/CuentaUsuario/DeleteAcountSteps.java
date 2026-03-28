@@ -6,6 +6,7 @@ import io.cucumber.java.en.And;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import lippia.web.services.Paciente.CuentaUsuario.DeleteAcountService;
+import lippia.web.services.Paciente.CuentaUsuario.LoginPacienteService;
 
 public class DeleteAcountSteps extends PageSteps {
     @Then("visualizo la pagina de Perfil")
@@ -42,4 +43,5 @@ public class DeleteAcountSteps extends PageSteps {
     public void elUsuarioVisualizaLaPaginaDePerfil() {
 
     }
+
 }
