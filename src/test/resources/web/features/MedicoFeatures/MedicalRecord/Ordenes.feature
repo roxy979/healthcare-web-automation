@@ -1,4 +1,4 @@
-@ExpedientesClinicos @Pacientes @ToBeAutomated
+@ExpedientesClinicos @Ordenes @Pacientes
 Feature:Expedientes Clinicos
 
   Background:
@@ -7,11 +7,11 @@ Feature:Expedientes Clinicos
     And el usuario ingresa con credenciales de usuario rsw0tbn56x@lnovic.com y contraseña Crowdar*2026
     And el usuario presiona boton de Iniciar sesion
     And el usuario verifica que esta en la homepage del medico
-    And el usuario ingresa con el nombre Sara Key del paciente
+    And el usuario ingresa con el nombre Maria de los Milagros test del paciente
     And el usuario presiona boton
     And el usuario visualiza pagina de Expediente del paciente
 
-  @Ordenesvacias  @Automated @Ejecuciones @Ro
+  @Ordenesvacias @Consultar @Automated @Regression
 
   Scenario: Validar que no existen recetas asignadas
 
@@ -19,7 +19,7 @@ Feature:Expedientes Clinicos
     Then el usuario visualiza que no existen ordenes registradas
 
 
-  @OrdenesExistentes  @ToBeAutomated
+  @OrdenesExistentes @ConsultarS @Automated @Regression
 
   Scenario: Validar que existen recetas asignadas
 

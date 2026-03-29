@@ -1,4 +1,4 @@
-@EstudiosMedicosPaciente @ToBeAutomated @UploadFile
+@Carga_de_analisis  @Pacientes @ToBeAutomated
 Feature:Estudios Medicos
 
   Background:
@@ -7,8 +7,9 @@ Feature:Estudios Medicos
     And el usuario presiona boton Iniciar sesion
     And el usuario verifica que esta en la homepage
 
-     #Caso no desarrollado por falta de tiempo
-  @UploadFile
+
+  @UploadFile @ToBeAutomated
+    #Caso no desarrollado por falta de tiempo
   Scenario: Cargar analisis de sangre del paciente
 
 

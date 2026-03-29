@@ -1,6 +1,6 @@
 @AgendaMedica @ToBeAutomated
 Feature:Agenda
-    #Caso no desarrollado por falta de tiempo
+    #Caso no desarrollado por inestabilidad del sistema y falta de tiempo
   Scenario: Eliminar Horario
 
     Given el usuario se encuentra en la pagina de ingreso medico de Arche Salud

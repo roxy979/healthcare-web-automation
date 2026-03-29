@@ -4,7 +4,7 @@ Feature: User Register
   Background:
     Given el usuario se encuentra en la pagina Arche Salud
 
-  @EliminarCuenta @Regresion @Automated @Tobias
+  @EliminarCuenta @Regresion @Automated
   Scenario Outline: Borro una cuenta registrada
     And hago click boton acceder
     And hago click en el boton Registrarte

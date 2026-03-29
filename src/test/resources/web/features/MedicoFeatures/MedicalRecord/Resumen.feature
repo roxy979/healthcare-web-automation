@@ -1,4 +1,4 @@
-@ExpedientesClinicos @Pacientes @ToBeAutomated
+@ExpedientesClinicos @Resumen @Pacientes
 Feature:Expedientes Clinicos
 
  Background:
@@ -11,7 +11,7 @@ Feature:Expedientes Clinicos
   And el usuario presiona boton
   And el usuario visualiza pagina de Expediente del paciente
 
- @CancelarRegistro @TobeAutomated @Ro
+ @CancelarRegistro @Resumen @Cancelar @Automated @Regression
  Scenario: Completar y cancelar el registro de informacion personal del paciente
 
   When el usuario se encuentra en la seccion Informacion personal
@@ -31,7 +31,7 @@ Feature:Expedientes Clinicos
   Then el usuario visualiza el formulario sin cambios
 
 
- @RegistrarDatos @TobeAutomated @Ro
+ @RegistrarDatos @Resumen @Registrar @Automated @Regression
  Scenario: Completar y registrar informacion personal del paciente
 
   When el usuario se encuentra en la seccion Informacion personal
@@ -50,7 +50,7 @@ Feature:Expedientes Clinicos
   And el usuario presiona boton Enviar
   Then el usuario visualiza informacion registrada
 
- @CancelarRegistroDatosAntr @ToBeAutomated @Ro
+ @CancelarRegistroDatosAntr @Resumen @Cancelar @Automated @Regression
  Scenario: Completar y cancelar registro de datos antropométricos
 
   When el usuario se encuentra en la seccion Datos Antropométricos
@@ -61,7 +61,7 @@ Feature:Expedientes Clinicos
   Then el usuario visualiza que no registraron datos
 
 
- @RegistrarDatosAntr  @ToBeAutomated @Ro
+ @RegistrarDatosAntr @Resumen @Registrar @Automated @Regression
  Scenario: Completar y registrar datos antropométricos
 
   When el usuario se encuentra en la seccion Datos Antropométricos

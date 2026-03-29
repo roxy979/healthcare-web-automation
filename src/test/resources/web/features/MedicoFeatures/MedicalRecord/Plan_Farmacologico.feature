@@ -1,4 +1,4 @@
-@ExpedientesClinicos @Pacientes @ToBeAutomated
+@ExpedientesClinicos @Pacientes @Plan_farmacologico @ToBeAutomated
 Feature:Expedientes Clinicos
 
   Background:
@@ -11,8 +11,9 @@ Feature:Expedientes Clinicos
     And el usuario presiona boton
     And el usuario visualiza pagina de Expediente del paciente
 
-  @RevisarTriageAceptado
+  @RevisarTriageAceptado @ToBeAutomated
 
+  #Caso no desarrollado por inestabilidad del sistema y falta de tiempo
   Scenario: Asignar Plan Farmacologico
 
    When el usuario presiona la solapa Plan Farmacologico

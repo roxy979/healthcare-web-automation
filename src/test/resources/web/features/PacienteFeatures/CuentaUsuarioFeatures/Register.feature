@@ -4,7 +4,7 @@ Feature: Registro usuario
   Background:
     Given el usuario se encuentra en la pagina Arche Salud
 
-  @Registro @RegistroExitoso @Regression @Automated @Tobias
+  @Registro @RegistroExitoso @Regression @Automated
   Scenario Outline: Registro usuario exitoso con mail
     And hago click boton acceder
     And hago click en el boton Registrarte
@@ -17,7 +17,7 @@ Feature: Registro usuario
       | mail                            | pass      |
       | crowdarArche@gmail.com          | 12345678@ |
 
-  @Registro @RegistroFallido @Regression @Automated @Tobias
+  @Registro @RegistroFallido @Regression @Automated
   Scenario Outline: Registro usuario fallido con mail ya registrado
     And hago click boton acceder
     And hago click en el boton Registrarte
@@ -30,7 +30,7 @@ Feature: Registro usuario
       | mail                   | pass      | leyend                                                      |
       | archeTesting@gmail.com | 01234567@ | Este email ya está registrado, intenta con inicio de sesión |
 
-  @Registro @RegistrosFallidos @Regression @Automated @Tobias
+  @Registro @RegistrosFallidos @Regression @Automated
   Scenario Outline: Registro de usuario fallido por campos incompletos
     And hago click boton acceder
     And hago click en el boton Registrarte
