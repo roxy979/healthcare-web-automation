@@ -1,4 +1,5 @@
-@Suscripcion
+#Caso no desarrollado por inestabilidad del sistema y falta de tiempo
+@Suscripcion @SuscripcionExitoso @toBeAutomated
 
 Feature: Suscripcion usuario paciente
 

@@ -1,16 +1,17 @@
+#Caso no desarrollado por inestabilidad del sistema y falta de tiempo
 @Triage
 Feature: Triage
 
   Background:
-    Given me encuentro en la pagina Arche Salud
-    And hago click boton acceder
-    And hago click en el boton Registrarte
-    And seteo el campo email con ArcheSaludTest@gmail.com
-    And seteo el campo contraseña con 12345678@
-    And hago click en el boton Crear Cuenta
-    And visualizo la home page
+    Given el usuario se encuentra en la pagina Arche Salud
+    And el usuario hace click en el boton acceder
+    And el usuario hace click en el boton Registrarte
+    And el usuario setea el campo email con ArcheSaludTest@gmail.com
+    And el usuario setea el campo contraseña con 12345678@
+    And el usuario hace click en el boton Crear Cuenta
+    And el usuario visualiza la home page
 
-  @TriageExitoso @toBeAutomated @Tobias
+  @TriageExitoso @toBeAutomated @Regresion @Tobias
   Scenario Outline: Completo el triage exitosamente
     And hago click en el boton Triage
     And hago click en el boton continuar

@@ -61,7 +61,6 @@ public class TriageService extends ActionManager {
     public static void seleccionarProvincia(String provincia) {
         String xpath = String.format(TriageConstants.OPCION_PROVINCIA, provincia);
 
-
         click(xpath);
     }
 
