@@ -75,6 +75,7 @@ Background:
      And la fecha detectada se muestra en el campo correspondiente
      And se muestra el mensaje "Estudio guardado correctamente" 
      
+    @Regression @HappyPath @IA @Fecha  
     Scenario: Fecha detectada inválida (fecha futura)
      When el usuario presiona el botón "Cargar resultados" 
      And el usuario selecciona un archivo de análisis con una fecha futura
