@@ -74,4 +74,13 @@ Background:
      Then el sistema detecta automáticamente la fecha del análisis
      And la fecha detectada se muestra en el campo correspondiente
      And se muestra el mensaje "Estudio guardado correctamente" 
+     
+    Scenario: Fecha detectada inválida (fecha futura)
+     When el usuario presiona el botón "Cargar resultados" 
+     And el usuario selecciona un archivo de análisis con una fecha futura
+     And el sistema procesa el archivo mediante IA
+     Then el sistema detecta la fecha
+     But la fecha es inválida
+     And se muestra el mensaje "La fecha ingresada no es válida"
+     And el usuario debe corregir la fecha para continuar
   
