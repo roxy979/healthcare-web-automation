@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+		 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		 xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
 	<modelVersion>4.0.0</modelVersion>
+
 	<parent>
 		<groupId>io.lippia</groupId>
 		<artifactId>root</artifactId>
 		<version>3.3.0.4</version>
 	</parent>
 
-	<groupId>Lippia-Web-Example-Project</groupId>
-	<artifactId>LippiaWebExampleProject</artifactId>
+	<groupId>com.rosanacontreras.automation</groupId>
+	<artifactId>healthcare-web-automation</artifactId>
 	<version>1.0.0</version>
-	<name>crowdar_automation_web</name>
+	<name>healthcare-web-automation</name>
 
 	<packaging>jar</packaging>
 
@@ -18,38 +22,28 @@
 		<maven.build.timestamp.format>yyyyMMdd_HHmm</maven.build.timestamp.format>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-		<!-- default configuration chrome local -->
+		<!-- Browser configuration -->
 		<crowdar.projectType></crowdar.projectType>
 		<crowdar.driver.capabilities.json_path></crowdar.driver.capabilities.json_path>
 		<crowdar.setupStrategy></crowdar.setupStrategy>
 		<crowdar.driverHub></crowdar.driverHub>
 		<runner></runner>
 
-		<!-- cucumber options -->
+		<!-- Cucumber -->
 		<cucumber.stepsDefinitions>--glue / </cucumber.stepsDefinitions>
-		<cucumber.hooks>--glue	com/crowdar/bdd/cukes/hooks</cucumber.hooks>
+		<cucumber.hooks>--glue com/crowdar/bdd/cukes/hooks</cucumber.hooks>
 		<cucumber.tags>@Automated</cucumber.tags>
 		<pretty.plugin>--plugin pretty</pretty.plugin>
-		<crowdar.cucumber.plugins>--plugin pretty --plugin com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter: --plugin com.crowdar.examples.listeners.CucumberListener:</crowdar.cucumber.plugins>
-		<crowdar.extent.host.name>LocalMachine</crowdar.extent.host.name>
-		<crowdar.extent.environment>Local</crowdar.extent.environment>
-		<crowdar.extent.user.name>User.name</crowdar.extent.user.name>
-		<cucumber.report>--plugin lippia.web.reporters.CucumberReporter:</cucumber.report>
-		<test-manager.report>--plugin lippia.web.reporters.TestManagerReporter:</test-manager.report>
-		<crowdar.cucumber.option>src/test/resources/web/features ${cucumber.hooks} ${cucumber.stepsDefinitions} --tags 'not @Ignore' --tags ${cucumber.tags} --plugin pretty ${test-manager.report}</crowdar.cucumber.option>
+		<crowdar.cucumber.plugins>--plugin pretty --plugin com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:</crowdar.cucumber.plugins>
+		<cucumber.report>--plugin com.rosanacontreras.automation.reporters.CucumberReporter:</cucumber.report>
+		<crowdar.cucumber.option>src/test/resources/web/features ${cucumber.hooks} ${cucumber.stepsDefinitions} --tags 'not @Ignore' --tags ${cucumber.tags} --plugin pretty</crowdar.cucumber.option>
 
-		<!-- client project custom properties -->
-		<web-app.url>https://staging-app.vivibalance.com/auth/onboarding</web-app.url>
-		<web-app.url2>https://staging-hcp.archesalud.com/auth/sign-in</web-app.url2>
-
-
+		<!-- Demo environment URLs -->
+		<web-app.url>https://demo-app-url.com</web-app.url>
+		<web-app.url2>https://demo-hcp-url.com</web-app.url2>
 	</properties>
+
 	<profiles>
-
-		<!-- @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ -->
-		<!--    Profiles related to Browser requirementes    -->
-		<!-- @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ -->
-
 		<profile>
 			<id>chrome</id>
 			<activation>
@@ -77,10 +71,6 @@
 			</properties>
 		</profile>
 
-		<!-- @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ -->
-		<!--   Profiles related to Driver Instance petition   -->
-		<!-- @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ -->
-
 		<profile>
 			<id>local</id>
 			<activation>
@@ -95,14 +85,9 @@
 			<id>stack_local</id>
 			<properties>
 				<crowdar.setupStrategy>web.SeleniumGridStrategy</crowdar.setupStrategy>
-				<!-- you can set your seleniumGrid url -->
 				<crowdar.driverHub>http://localhost:4444/wd/hub</crowdar.driverHub>
 			</properties>
 		</profile>
-
-		<!-- @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ -->
-		<!--   Profiles related to Runners ejecutions         -->
-		<!-- @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ -->
 
 		<profile>
 			<id>secuencial</id>
@@ -121,17 +106,20 @@
 			</properties>
 		</profile>
 	</profiles>
+
 	<dependencies>
 		<dependency>
 			<groupId>io.lippia</groupId>
 			<artifactId>core</artifactId>
 			<version>3.3.0.3</version>
 		</dependency>
+
 		<dependency>
 			<groupId>io.lippia.report</groupId>
 			<artifactId>ltm-cucumber4-adapter</artifactId>
 			<version>2.0.1</version>
 		</dependency>
+
 		<dependency>
 			<groupId>io.github.bonigarcia</groupId>
 			<artifactId>webdrivermanager</artifactId>
@@ -144,16 +132,19 @@
 				</exclusion>
 			</exclusions>
 		</dependency>
+
 		<dependency>
 			<groupId>io.lippia.report</groupId>
 			<artifactId>extentreports-cucumber4-adapter</artifactId>
 			<version>1.1.0.10</version>
 		</dependency>
 	</dependencies>
+
 	<build>
 		<filters>
 			<filter>src/main/resources/cucumber.properties</filter>
 		</filters>
+
 		<plugins>
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
@@ -164,17 +155,6 @@
 					<suiteXmlFiles>
 						<suiteXmlFile>${runner}</suiteXmlFile>
 					</suiteXmlFiles>
-					<systemPropertyVariables>
-						<TEST_MANAGER_USERNAME></TEST_MANAGER_USERNAME>
-						<TEST_MANAGER_PASSWORD></TEST_MANAGER_PASSWORD>
-						<TEST_MANAGER_API_HOST>https://crowdaracademy.testmanager.lippia.io</TEST_MANAGER_API_HOST>
-						<TEST_MANAGER_API_PORT></TEST_MANAGER_API_PORT>
-						<TEST_MANAGER_RUN_NAME>TestArcheSaludAUTO</TEST_MANAGER_RUN_NAME>
-						<TEST_MANAGER_PROJECT_CODE>ARCHBAL</TEST_MANAGER_PROJECT_CODE>
-						<TEST_MANAGER_REPOSITORY_URL>https://github.com/archesoftwarestudio/lippia-crowdar-balance.git</TEST_MANAGER_REPOSITORY_URL>
-						<TEST_MANAGER_REPOSITORY_BRANCH>main</TEST_MANAGER_REPOSITORY_BRANCH>
-						<TEST_MANAGER_ACCESS_TOKEN>lIqg6kQ3PLmMINncRoBozhu1lxBbIBinhktkO1I059dYYPZ2n4+QXUDEbwiHHi1pSjdbFEsuHDRwMkmo0YIiq8AjrEMOm6Und+51GC4LCNev5ktNGA==</TEST_MANAGER_ACCESS_TOKEN>
-					</systemPropertyVariables>
 				</configuration>
 			</plugin>
 		</plugins>
